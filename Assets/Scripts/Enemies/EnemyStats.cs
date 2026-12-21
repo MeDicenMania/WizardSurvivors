@@ -19,13 +19,17 @@ public class EnemyStats : MonoBehaviour, IEnemy
     public float currentHealth;
     public float currentDamage;
 
+    EnemyHitFeedback feedback;
+
+    public Element currentElement;
     public float despawnDistance = 40f;
     protected Transform player;
-
+    public bool dealsContactDamage = true;
     protected virtual void Awake()
     {
         pool = FindAnyObjectByType<EnemyPool>();
         ResetStats();
+        feedback = GetComponent<EnemyHitFeedback>();
     }
 
     protected virtual void Start()
@@ -37,13 +41,12 @@ public class EnemyStats : MonoBehaviour, IEnemy
         }
     }
 
-    // Método de IEnemy para asignar el pool al crearse
     public void SetPool(IObjectPool<EnemyStats> poolRef)
     {
         objectPool = poolRef;
     }
 
-    // Método de IEnemy para resetear los valores originales al salir del Pool
+  
     public virtual void Initialize(Vector3 spawnPosition)
     {
         isReleasedToPool = false;
@@ -58,6 +61,7 @@ public class EnemyStats : MonoBehaviour, IEnemy
             currentDamage = enemyData.Damage;
             currentHealth = enemyData.MaxHealth;
             currentMoveSpeed = enemyData.MoveSpeed;
+            currentElement = enemyData.Element;
         }
     }
 
@@ -69,11 +73,13 @@ public class EnemyStats : MonoBehaviour, IEnemy
         }
     }
 
-    public virtual void TakeDamage(float damage)
+    public void TakeDamage(float dmg, Element element = Element.None)
     {
-        currentHealth -= damage;
+        if (feedback != null) feedback.Play(element);
+      
+        currentHealth -= dmg;
 
-        if (currentHealth <= 0)
+        if (currentHealth <= 0f)
         {
             Kill();
         }
@@ -97,7 +103,7 @@ public class EnemyStats : MonoBehaviour, IEnemy
             sp.OnEnemyKill();
         }
 
-        // Soltar gema de experiencia antes de desactivar y devolver al Pool
+       
         ExperienceDrop expDrop = GetComponent<ExperienceDrop>();
         if (expDrop != null)
         {
@@ -107,7 +113,7 @@ public class EnemyStats : MonoBehaviour, IEnemy
         Deactivate();
     }
 
-    // Devuelve el enemigo al ObjectPool (como en la diapositiva 9 del PDF de Pool)
+   
     public virtual void Deactivate()
     {
         if (objectPool != null)
@@ -126,11 +132,15 @@ public class EnemyStats : MonoBehaviour, IEnemy
 
     protected virtual void OnCollisionStay2D(Collision2D col)
     {
-        if (col.gameObject.CompareTag("Player"))
-        {
-            PlayerStats targetPlayer = col.gameObject.GetComponent<PlayerStats>();
-            Attack(targetPlayer);
-        }
+        if (!dealsContactDamage) return;
+        
+            if (col.gameObject.CompareTag("Player"))
+            {
+                PlayerStats targetPlayer = col.gameObject.GetComponent<PlayerStats>();
+                Attack(targetPlayer);
+            }
+        
+
     }
 
     protected void ReturnEnemy()

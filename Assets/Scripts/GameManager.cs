@@ -44,12 +44,14 @@ public class GameManager : MonoBehaviour
     private InventoryManager inventory;
     //BOOLS
     public bool ischoosingUpgrades = false; //chequea si el jugador esta eligiendo mejoras osea se pausa el tiempo todo
+    public bool isShoping = false;
+
 
     public bool isGameOver = false;
     public static GameManager instance;
 
     [Header("Shop")]
-    public bool isShoping = false;
+    
     public TextMeshProUGUI cheapestOption;
     public ShopManager shopManager;
 
@@ -70,7 +72,6 @@ public class GameManager : MonoBehaviour
     }
     void Update()
     {
-        // La tecla P se lee siempre, igual que Escape en la pausa
         if (Input.GetKeyDown(KeyCode.P))
         {
             if (currentState == GameState.InShop)
@@ -78,6 +79,7 @@ public class GameManager : MonoBehaviour
             else if (currentState == GameState.Gameplay)
                 StartShoping();
         }
+
 
         switch (currentState)
         {
@@ -109,6 +111,14 @@ public class GameManager : MonoBehaviour
                 break;
 
             case GameState.InShop:
+                if (!isShoping)
+                {
+                    isShoping = true;
+                    Time.timeScale = 0;
+                    shopScreen.SetActive(true);
+                    
+                }
+                CheckShop();
                 CheckForPause();
                 break;
         }
@@ -160,10 +170,7 @@ public class GameManager : MonoBehaviour
             {
                 EndShoping();
             }
-            else
-            {
-                StartShoping();
-            }
+           
         }
     }
     
@@ -248,10 +255,11 @@ public class GameManager : MonoBehaviour
     public void StartShoping()
     {
         ChangeState(GameState.InShop);
-        isShoping = true;
-        Time.timeScale = 0;
-        shopScreen.SetActive(true);
+        playerobject.SendMessage("RemoveandApllyUI");
+
     }
+
+
 
     public void EndShoping()
     {
@@ -262,4 +270,7 @@ public class GameManager : MonoBehaviour
     }
 
 
-}
+    }
+
+
+

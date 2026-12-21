@@ -8,6 +8,7 @@ public class NearestEnemySpellController : SpellSystem
 {
     protected override void Cast()
     {
+        //Debug.Log($"Base: {spellData.Damage} x {playerStats.CurrentDamage}"); //DEBUG LOG SACAR DSP
         base.Cast();
 
         if (pc == null || spellData == null || spellData.Prefab == null)
@@ -18,9 +19,12 @@ public class NearestEnemySpellController : SpellSystem
             return;
 
         GameObject projectile = Instantiate(spellData.Prefab, transform.position, Quaternion.identity);
-        IceKnife iceKnife = projectile.GetComponent<IceKnife>();
-        if (iceKnife != null)
-            iceKnife.DirectionCheck(aimDirection);
+        ProjectileSpells spell = projectile.GetComponent<ProjectileSpells>();
+        if (spell != null)
+        {
+            spell.SetDamageSource(BuildDamageSource());
+            spell.DirectionCheck(aimDirection);
+        }
     }
 
     private Vector2 GetNearestEnemyDirection()

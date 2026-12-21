@@ -35,8 +35,7 @@ public class Spawner : MonoBehaviour
                 enemyFactory = gameObject.AddComponent<EnemyFactory>();
         }
 
-        // Registramos automáticamente los prefabs de las oleadas en el Factory + Pool
-        // para que al dar Play ya se pre-instancien desactivados en la escena
+    
         foreach (var wave in waves)
         {
             foreach (var group in wave.enemyGroups)

@@ -1,0 +1,41 @@
+using UnityEngine;
+
+
+public class SpellSystem : MonoBehaviour
+{
+    [Header("Spell Stats")]
+
+    public SpellsScriptableObjects spellData;
+    
+    public float currentCooldown;
+   
+
+    protected PlayerController pc;
+
+  protected virtual void Start()
+    {
+        pc = FindAnyObjectByType<PlayerController>();
+     
+
+        currentCooldown = spellData.Cooldown;
+    }
+
+    // Update is called once per frame
+    protected virtual void Update()
+    {
+        currentCooldown -= Time.deltaTime;
+
+
+        if(currentCooldown <= 0f)
+        {
+            Cast();
+        }
+    }
+
+
+
+    protected virtual void Cast()
+    {
+        currentCooldown = spellData.Cooldown;
+    }
+}

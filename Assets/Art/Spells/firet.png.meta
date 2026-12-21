@@ -1,0 +1,408 @@
+fileFormatVersion: 2
+guid: 7f129ade68e730d4190e8c0da5f046a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4063481274581425691
+    second: firet_0
+  - first:
+      213: 6318727063538238567
+    second: firet_1
+  - first:
+      213: 6247305086317375114
+    second: firet_2
+  - first:
+      213: 1206727861012069582
+    second: firet_3
+  - first:
+      213: 1746665000141800417
+    second: firet_4
+  - first:
+      213: -1328286511139187170
+    second: firet_5
+  - first:
+      213: -5758824309918948522
+    second: firet_6
+  - first:
+      213: -6273934844053668425
+    second: firet_7
+  - first:
+      213: 1642284379330386696
+    second: firet_8
+  - first:
+      213: 7901584486452645846
+    second: firet_9
+  - first:
+      213: -3065690868212119882
+    second: firet_10
+  - first:
+      213: 7135527427805803453
+    second: firet_11
+  - first:
+      213: -6895959978893500161
+    second: firet_12
+  - first:
+      213: 799021695247445318
+    second: firet_13
+  - first:
+      213: 5782011703745309120
+    second: firet_14
+  - first:
+      213: 1216378350099891325
+    second: firet_15
+  - first:
+      213: -9195762119199244620
+    second: firet_16
+  - first:
+      213: 5670276570894261558
+    second: firet_17
+  - first:
+      213: -4765618715904591806
+    second: firet_18
+  - first:
+      213: 3521890638108980395
+    second: firet_19
+  - first:
+      213: 6633131377203927287
+    second: firet_20
+  - first:
+      213: 601036474228196486
+    second: firet_21
+  - first:
+      213: 6354082342667342963
+    second: firet_22
+  - first:
+      213: 8592786580639675840
+    second: firet_23
+  - first:
+      213: -8239835948688747757
+    second: firet_24
+  - first:
+      213: -6996433509307632436
+    second: firet_25
+  - first:
+      213: 7700892241769064278
+    second: firet_26
+  - first:
+      213: -7805301125880653772
+    second: firet_27
+  - first:
+      213: 4693088294193011258
+    second: firet_28
+  - first:
+      213: 4908457489264727392
+    second: firet_29
+  - first:
+      213: -2004418878777353481
+    second: firet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 35
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: firet_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e16f1d5f4d9b97c0800000000000000
+      internalID: -4063481274581425691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 16
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76408d649c0a0b750800000000000000
+      internalID: 6318727063538238567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 6
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e34f0b30966d3810800000000000000
+      internalID: 1746665000141800417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 5
+        width: 55
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d5f52bf7ed0be40800000000000000
+      internalID: 5670276570894261558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_26
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 4
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657e43c51b01fda60800000000000000
+      internalID: 7700892241769064278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_29
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 4
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065dab294185e1440800000000000000
+      internalID: 4908457489264727392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firet_30
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 4
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa936d46afde24e0800000000000000
+      internalID: -2004418878777353481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 70dce7fde4c85ab42aec7ec0102117ff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      firet_0: -4063481274581425691
+      firet_1: 6318727063538238567
+      firet_10: -3065690868212119882
+      firet_11: 7135527427805803453
+      firet_12: -6895959978893500161
+      firet_13: 799021695247445318
+      firet_14: 5782011703745309120
+      firet_15: 1216378350099891325
+      firet_16: -9195762119199244620
+      firet_17: 5670276570894261558
+      firet_18: -4765618715904591806
+      firet_19: 3521890638108980395
+      firet_2: 6247305086317375114
+      firet_20: 6633131377203927287
+      firet_21: 601036474228196486
+      firet_22: 6354082342667342963
+      firet_23: 8592786580639675840
+      firet_24: -8239835948688747757
+      firet_25: -6996433509307632436
+      firet_26: 7700892241769064278
+      firet_27: -7805301125880653772
+      firet_28: 4693088294193011258
+      firet_29: 4908457489264727392
+      firet_3: 1206727861012069582
+      firet_30: -2004418878777353481
+      firet_4: 1746665000141800417
+      firet_5: -1328286511139187170
+      firet_6: -5758824309918948522
+      firet_7: -6273934844053668425
+      firet_8: 1642284379330386696
+      firet_9: 7901584486452645846
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

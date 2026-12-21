@@ -1,0 +1,412 @@
+fileFormatVersion: 2
+guid: f555a094faf9a6b4e9c6b6a4051a1ce8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -868875228932625522
+    second: Part 2ICEt_0
+  - first:
+      213: -2508043233045457809
+    second: Part 2ICEt_1
+  - first:
+      213: -45766540376517102
+    second: Part 2ICEt_2
+  - first:
+      213: -97284856355759279
+    second: Part 2ICEt_3
+  - first:
+      213: 6765045754394313209
+    second: Part 2ICEt_4
+  - first:
+      213: -5683211270572637128
+    second: Part 2ICEt_5
+  - first:
+      213: -3550749173598607320
+    second: Part 2ICEt_6
+  - first:
+      213: 6662941473201008494
+    second: Part 2ICEt_7
+  - first:
+      213: 1803916980677963046
+    second: Part 2ICEt_8
+  - first:
+      213: -2048839340759832890
+    second: Part 2ICEt_9
+  - first:
+      213: -6105161318474531257
+    second: Part 2ICEt_10
+  - first:
+      213: 4944782305439954441
+    second: Part 2ICEt_11
+  - first:
+      213: -1710805523859604373
+    second: Part 2ICEt_12
+  - first:
+      213: 5289625562449765339
+    second: Part 2ICEt_13
+  - first:
+      213: 431934391230903172
+    second: Part 2ICEt_14
+  - first:
+      213: -3136005691011431779
+    second: Part 2ICEt_15
+  - first:
+      213: -2955277744293830650
+    second: Part 2ICEt_16
+  - first:
+      213: 3100081327654799134
+    second: Part 2ICEt_17
+  - first:
+      213: 8286419244266623443
+    second: Part 2ICEt_18
+  - first:
+      213: -8814373865480777827
+    second: Part 2ICEt_19
+  - first:
+      213: -1752916658359727248
+    second: Part 2ICEt_20
+  - first:
+      213: -7506044452182203119
+    second: Part 2ICEt_21
+  - first:
+      213: 772397978105266321
+    second: Part 2ICEt_22
+  - first:
+      213: 1203621922728122395
+    second: Part 2ICEt_23
+  - first:
+      213: 6791393997718547872
+    second: Part 2ICEt_24
+  - first:
+      213: 7850554815697177003
+    second: Part 2ICEt_25
+  - first:
+      213: 9045992843768163682
+    second: Part 2ICEt_26
+  - first:
+      213: 2284605521027308329
+    second: Part 2ICEt_27
+  - first:
+      213: 7186869528583089642
+    second: Part 2ICEt_28
+  - first:
+      213: -6573403881955897065
+    second: Part 2ICEt_29
+  - first:
+      213: -1910474594164155856
+    second: Part 2ICEt_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 35
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Part 2ICEt_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 22
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ba551359221f3f0800000000000000
+      internalID: -868875228932625522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 19
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64d00db7f3a13dd0800000000000000
+      internalID: -2508043233045457809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 10
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bd3e640ff56aef0800000000000000
+      internalID: -97284856355759279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_17
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 4
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e178fa5ea83b50b20800000000000000
+      internalID: 3100081327654799134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 5
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26de68d4092d98d70800000000000000
+      internalID: 9045992843768163682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_29
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 6
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71158da2ff396c4a0800000000000000
+      internalID: -6573403881955897065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Part 2ICEt_30
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 5
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03adf6e8a71ac75e0800000000000000
+      internalID: -1910474594164155856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 939c26218860f5048b9fdd6ea312b58b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
+    nameFileIdTable:
+      Part 2ICEt_0: -868875228932625522
+      Part 2ICEt_1: -2508043233045457809
+      Part 2ICEt_10: -6105161318474531257
+      Part 2ICEt_11: 4944782305439954441
+      Part 2ICEt_12: -1710805523859604373
+      Part 2ICEt_13: 5289625562449765339
+      Part 2ICEt_14: 431934391230903172
+      Part 2ICEt_15: -3136005691011431779
+      Part 2ICEt_16: -2955277744293830650
+      Part 2ICEt_17: 3100081327654799134
+      Part 2ICEt_18: 8286419244266623443
+      Part 2ICEt_19: -8814373865480777827
+      Part 2ICEt_2: -45766540376517102
+      Part 2ICEt_20: -1752916658359727248
+      Part 2ICEt_21: -7506044452182203119
+      Part 2ICEt_22: 772397978105266321
+      Part 2ICEt_23: 1203621922728122395
+      Part 2ICEt_24: 6791393997718547872
+      Part 2ICEt_25: 7850554815697177003
+      Part 2ICEt_26: 9045992843768163682
+      Part 2ICEt_27: 2284605521027308329
+      Part 2ICEt_28: 7186869528583089642
+      Part 2ICEt_29: -6573403881955897065
+      Part 2ICEt_3: -97284856355759279
+      Part 2ICEt_30: -1910474594164155856
+      Part 2ICEt_4: 6765045754394313209
+      Part 2ICEt_5: -5683211270572637128
+      Part 2ICEt_6: -3550749173598607320
+      Part 2ICEt_7: 6662941473201008494
+      Part 2ICEt_8: 1803916980677963046
+      Part 2ICEt_9: -2048839340759832890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

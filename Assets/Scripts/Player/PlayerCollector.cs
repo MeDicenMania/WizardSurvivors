@@ -1,30 +1,52 @@
-using Unity.VisualScripting;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerCollector : MonoBehaviour
 {
+    public float pullSpeed = 10f;
+
     PlayerStats player;
     CircleCollider2D playerCollector;
-    public float pullSpeed;
-    private void Start()
+
+    readonly List<Transform> attracted = new List<Transform>();
+
+    void Start()
     {
         player = FindAnyObjectByType<PlayerStats>();
         playerCollector = GetComponent<CircleCollider2D>();
     }
+
     void Update()
     {
         playerCollector.radius = player.CurrentMagnet;
+        PullAttracted();
     }
-    private void OnTriggerEnter2D(Collider2D col)
-    {
-        if(col.gameObject.TryGetComponent(out ICollectible collectible))
-        {
-            Rigidbody2D rb = col.GetComponent<Rigidbody2D>();
-            Vector2 forceDirection = (transform.position - col.transform.position).normalized;
-            rb.AddForce(forceDirection *  pullSpeed);
 
-            collectible.Collect();
+    void OnTriggerEnter2D(Collider2D col)
+    {
+        ICollectible collectible = col.GetComponentInParent<ICollectible>();
+        if (collectible == null) return;
+
+        Transform t = (collectible as MonoBehaviour).transform;
+        if (!attracted.Contains(t))
+            attracted.Add(t);
+    }
+
+    void PullAttracted()
+    {
+        Vector3 target = player.transform.position;
+
+        for (int i = attracted.Count - 1; i >= 0; i--)
+        {
+            // Unity detecta objetos destruidos con este == null
+            if (attracted[i] == null)
+            {
+                attracted.RemoveAt(i);
+                continue;
+            }
+
+            attracted[i].position = Vector3.MoveTowards(
+                attracted[i].position, target, pullSpeed * Time.deltaTime);
         }
     }
-
 }

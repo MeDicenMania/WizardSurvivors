@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 147dc29a8783afe4089a579b39dd12fd, type: 3}
   m_Name: IceAura level 2
   m_EditorClassIdentifier: Assembly-CSharp::SpellsScriptableObjects
+  spellType: 0
+  element: 2
   prefab: {fileID: 7620905232270212023, guid: dc5d946a74483cf43b7e03e0e97c6f4a, type: 3}
   damage: 3
   speed: 0
@@ -19,6 +21,6 @@ MonoBehaviour:
   pierce: 15
   level: 2
   nextLevelPrefab: {fileID: 7397856654757198459, guid: 7e53940efb47dca4ebf27528a22dc3d4, type: 3}
-  icon: {fileID: 47077280302833220, guid: cd61bdb0d83cfee41a579bef919ac563, type: 3}
+  icon: {fileID: 8530391450576844873, guid: 75b3265f091c2d3409f9955cb49a175c, type: 3}
   name: Ice Aura level  2
   description: Damage is up by 2

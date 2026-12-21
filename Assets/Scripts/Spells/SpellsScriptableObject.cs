@@ -7,6 +7,15 @@ using UnityEngine;
 public class SpellsScriptableObjects : ScriptableObject
 {
     [SerializeField]
+    SpellType spellType;
+    public SpellType SpellType { get => spellType; private set => spellType = value; }
+
+
+    [SerializeField]
+    Element element;
+    public Element Element { get => element; private set => element = value; }
+
+    [SerializeField]
     GameObject prefab;
 
     public GameObject Prefab {get => prefab; private set => prefab = value; }

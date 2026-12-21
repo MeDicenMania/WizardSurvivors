@@ -12,12 +12,28 @@ public class SpellSystem : MonoBehaviour
 
     protected PlayerController pc;
 
-  protected virtual void Start()
+    protected PlayerStats playerStats;
+    [SerializeField] protected ElementsCounters chart;
+
+
+    protected virtual void Start()
     {
         pc = FindAnyObjectByType<PlayerController>();
-     
+        playerStats = FindAnyObjectByType<PlayerStats>();
 
         currentCooldown = spellData.Cooldown;
+    }
+
+    protected IDamageSource BuildDamageSource()
+    {
+        IDamageSource damage = new BaseDamage(spellData.Damage, playerStats.CurrentDamage);
+
+        if (spellData.Element != Element.None)
+        {
+            damage = new ElementalDamageDecorator(damage, spellData.Element, chart);
+        }
+
+        return damage;
     }
 
     // Update is called once per frame

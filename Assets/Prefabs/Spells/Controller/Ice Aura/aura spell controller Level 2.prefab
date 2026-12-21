@@ -46,3 +46,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AuraController
   spellData: {fileID: 11400000, guid: 3e9bad2db86f4f4448124ccc2f754730, type: 2}
   currentCooldown: 0
+  chart: {fileID: 11400000, guid: 01576ee51d82b454a889de7dca7830c1, type: 2}

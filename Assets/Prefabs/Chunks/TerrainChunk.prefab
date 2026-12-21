@@ -4660,7 +4660,7 @@ MonoBehaviour:
   - {fileID: 4778475044336377705, guid: 040b41493fdc2b545b4dbb477609cc21, type: 3}
   - {fileID: 2186380815580718144, guid: 18427206c991a7e4297850508d6db1cb, type: 3}
   - {fileID: 118840911222696595, guid: 3db2128e2b9e3ad4c8dafbc44a17a34a, type: 3}
-  - {fileID: 1942823092743447086, guid: 07e8165240c782945bc15cc76cd30e06, type: 3}
+  - {fileID: 3631740234009420810, guid: 0802bf010f82fa549b3fefdd42018969, type: 3}
 --- !u!61 &343723979955800581
 BoxCollider2D:
   m_ObjectHideFlags: 0

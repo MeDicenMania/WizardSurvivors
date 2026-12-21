@@ -7,7 +7,7 @@ public interface IEnemy
     GameObject GameObject { get; }
     void Initialize(Vector3 spawnPosition);
     void SetPool(IObjectPool<EnemyStats> pool);
-    void TakeDamage(float damage);
+    void TakeDamage(float damage,Element element);
     void Attack(PlayerStats player);
     void Deactivate();
 }

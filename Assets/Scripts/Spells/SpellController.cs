@@ -3,10 +3,12 @@ using UnityEngine;
 public class SpellController : SpellSystem
 {
     [SerializeField] bool shootClosestFirst = true;
+    PlayerStats playerStats;
 
     protected override void Start()
     {
         base.Start();
+        playerStats = FindAnyObjectByType<PlayerStats>();
     }
 
     protected override void Cast()
@@ -16,7 +18,23 @@ public class SpellController : SpellSystem
         Vector3 shootDir = GetTargetDirection();
         GameObject iceSpawned = Instantiate(spellData.Prefab);
         iceSpawned.transform.position = transform.position;
-        iceSpawned.GetComponent<ProjectileSpells>().DirectionCheck(shootDir);
+
+        ProjectileSpells projectile = iceSpawned.GetComponent<ProjectileSpells>();
+
+        IDamageSource damage = new BaseDamage(spellData.Damage, playerStats.CurrentDamage);
+        
+        
+        if (spellData.Element != Element.None)
+        {
+            damage = new ElementalDamageDecorator(damage, spellData.Element, chart);       //si no tiene elemento counter que pegue lo base osea 1 normal dsp capaz cambiar a 0 
+        }
+
+        projectile.SetDamageSource(damage);
+        projectile.DirectionCheck(shootDir);
+       
+
+
+
     }
 
     // Trackea y ordena enemigos por distancia

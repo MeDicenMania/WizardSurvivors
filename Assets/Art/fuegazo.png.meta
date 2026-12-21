@@ -1,0 +1,500 @@
+fileFormatVersion: 2
+guid: 2f86e87f5f24e1644a04559710c76cef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -477447369437932114
+    second: fuegazo_0
+  - first:
+      213: -1939163622840868882
+    second: fuegazo_1
+  - first:
+      213: 549086920704601964
+    second: fuegazo_2
+  - first:
+      213: 7201485179103391398
+    second: fuegazo_3
+  - first:
+      213: -6964886256470898585
+    second: fuegazo_4
+  - first:
+      213: 1782277662189057844
+    second: fuegazo_5
+  - first:
+      213: 5318117771559613778
+    second: fuegazo_6
+  - first:
+      213: -3636924873388411394
+    second: fuegazo_7
+  - first:
+      213: 6110360014742579495
+    second: fuegazo_8
+  - first:
+      213: -8616111422539406883
+    second: fuegazo_9
+  - first:
+      213: -5939474592665123651
+    second: fuegazo_10
+  - first:
+      213: -7161163855121471215
+    second: fuegazo_11
+  - first:
+      213: -7529558991608933137
+    second: fuegazo_12
+  - first:
+      213: -6294304319948513319
+    second: fuegazo_13
+  - first:
+      213: 2429897659791026946
+    second: fuegazo_14
+  - first:
+      213: -5483098564532921105
+    second: fuegazo_15
+  - first:
+      213: -2876400555308173056
+    second: fuegazo_16
+  - first:
+      213: 1288832854417969524
+    second: fuegazo_17
+  - first:
+      213: -538987865697431180
+    second: fuegazo_18
+  - first:
+      213: 3958990616648065205
+    second: fuegazo_19
+  - first:
+      213: -2080387624816315392
+    second: fuegazo_20
+  - first:
+      213: -9206421586346613041
+    second: fuegazo_21
+  - first:
+      213: -5495603992895653241
+    second: fuegazo_22
+  - first:
+      213: -2120604591703051546
+    second: fuegazo_23
+  - first:
+      213: -7229513011313397338
+    second: fuegazo_24
+  - first:
+      213: -297386405816990769
+    second: fuegazo_25
+  - first:
+      213: 1565970056836864
+    second: fuegazo_26
+  - first:
+      213: 6771663382712259211
+    second: fuegazo_27
+  - first:
+      213: -5958321799514150789
+    second: fuegazo_28
+  - first:
+      213: -6589327574396745521
+    second: fuegazo_29
+  - first:
+      213: -6638480175694040279
+    second: fuegazo_30
+  - first:
+      213: -2140544817949620948
+    second: fuegazo_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 28
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fuegazo_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 28
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea515b9a524cf59f0800000000000000
+      internalID: -477447369437932114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 25
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefd53b85f4b615e0800000000000000
+      internalID: -1939163622840868882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_2
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 22
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f296b25afbe9700800000000000000
+      internalID: 549086920704601964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 18
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aea2b38d90d0f360800000000000000
+      internalID: 7201485179103391398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_4
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 11
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7684d0ee9d0c75f90800000000000000
+      internalID: -6964886256470898585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 10
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43774e1471cebb810800000000000000
+      internalID: 1782277662189057844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 6
+        width: 52
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5b6eec81c078dc0800000000000000
+      internalID: -3636924873388411394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_10
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 6
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4ccbf935fb29da0800000000000000
+      internalID: -5939474592665123651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_29
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 7
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8456b9b710e84a0800000000000000
+      internalID: -6589327574396745521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_30
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 3
+        width: 61
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923b84fc3716fd3a0800000000000000
+      internalID: -6638480175694040279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fuegazo_31
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 3
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c254f4444d14b42e0800000000000000
+      internalID: -2140544817949620948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7a17ed23cb9627a4ab60302a79cfd266
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fuegazo_0: -477447369437932114
+      fuegazo_1: -1939163622840868882
+      fuegazo_10: -5939474592665123651
+      fuegazo_11: -7161163855121471215
+      fuegazo_12: -7529558991608933137
+      fuegazo_13: -6294304319948513319
+      fuegazo_14: 2429897659791026946
+      fuegazo_15: -5483098564532921105
+      fuegazo_16: -2876400555308173056
+      fuegazo_17: 1288832854417969524
+      fuegazo_18: -538987865697431180
+      fuegazo_19: 3958990616648065205
+      fuegazo_2: 549086920704601964
+      fuegazo_20: -2080387624816315392
+      fuegazo_21: -9206421586346613041
+      fuegazo_22: -5495603992895653241
+      fuegazo_23: -2120604591703051546
+      fuegazo_24: -7229513011313397338
+      fuegazo_25: -297386405816990769
+      fuegazo_26: 1565970056836864
+      fuegazo_27: 6771663382712259211
+      fuegazo_28: -5958321799514150789
+      fuegazo_29: -6589327574396745521
+      fuegazo_3: 7201485179103391398
+      fuegazo_30: -6638480175694040279
+      fuegazo_31: -2140544817949620948
+      fuegazo_4: -6964886256470898585
+      fuegazo_5: 1782277662189057844
+      fuegazo_6: 5318117771559613778
+      fuegazo_7: -3636924873388411394
+      fuegazo_8: 6110360014742579495
+      fuegazo_9: -8616111422539406883
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

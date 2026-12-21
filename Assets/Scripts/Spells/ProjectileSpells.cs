@@ -7,6 +7,8 @@ public class ProjectileSpells : MonoBehaviour
     protected Vector3 direction;
     public float destroyDelay;
     public SpellsScriptableObjects spellData;
+    protected IDamageSource damageSource;
+
 
     protected float currentDamage;
     protected float currentSpeed;
@@ -18,7 +20,7 @@ public class ProjectileSpells : MonoBehaviour
     {
         currentCooldown = spellData.Cooldown;
         currentSpeed = spellData.Speed;
-        currentDamage = spellData.Damage;
+        currentPierce = spellData.Pierce;
     }
 
     protected virtual void Start()
@@ -26,11 +28,12 @@ public class ProjectileSpells : MonoBehaviour
         Destroy(gameObject, destroyDelay);
     }
 
-    
-    public float getCurrentDamage()
+    public void SetDamageSource(IDamageSource source)
     {
-        return currentDamage *= FindAnyObjectByType<PlayerStats>().CurrentDamage;
+        damageSource = source;
     }
+
+   
     // Apunta el proyectil en 360 grados
     public void DirectionCheck(Vector3 dir)
     {
@@ -40,12 +43,16 @@ public class ProjectileSpells : MonoBehaviour
         transform.rotation = Quaternion.Euler(0f, 0f, angle);
     }
 
-    protected virtual void OnTriggerEnter2D(Collider2D col)
+    protected virtual void OnTriggerEnter2D(Collider2D col)                        //CALCULO DE DAÑOS LOS PROPS TIENEN VIDA Y SE ROMPEN Y BUENO LOS ENEMIGOS TBM
     {
         if(col.CompareTag("Enemy"))
         {
             EnemyStats enemy = col.GetComponent<EnemyStats>();
-            enemy.TakeDamage(getCurrentDamage());
+            float dmg = damageSource.CalculateDamage(enemy);
+            //Debug.Log($"{enemy.name} (elemento {enemy.currentElement}) -> daño {dmg}");   //LOGS SACAR DSP!!!!!
+           
+
+            enemy.TakeDamage(damageSource.CalculateDamage(enemy),spellData.Element);
             Pierce();
         } 
         else if (col.CompareTag("Prop"))
@@ -53,7 +60,7 @@ public class ProjectileSpells : MonoBehaviour
 
             if(col.gameObject.TryGetComponent(out BreakableProps breakable))
             {
-                breakable.TakeDamage(getCurrentDamage());
+                breakable.TakeDamage(damageSource.CalculateDamage(null));
                 Pierce();
             }
 

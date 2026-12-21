@@ -35,7 +35,7 @@ public class MeleSpells : MonoBehaviour
         if (col.CompareTag("Enemy"))
         {
             EnemyStats enemy = col.GetComponent<EnemyStats>();
-            enemy.TakeDamage(getCurrentDamage());
+            enemy.TakeDamage(getCurrentDamage(),SpellData.Element);
 
         }
         else if (col.CompareTag("Prop"))

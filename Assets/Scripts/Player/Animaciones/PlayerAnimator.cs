@@ -45,6 +45,7 @@ public class PlayerAnimator : MonoBehaviour
         {
             animator.SetBool("down", false);
         }
+        animator.SetBool("hor", controller.moveDir.x != 0);
 
     }
 
@@ -52,11 +53,11 @@ public class PlayerAnimator : MonoBehaviour
     {
         if (controller.lastHorizontal < 0)
         {
-            spriteRenderer.flipX = true;
+            spriteRenderer.flipX = false;
         }
         else
         {
-            spriteRenderer.flipX = false;
+            spriteRenderer.flipX = true;
         }
     }
 }

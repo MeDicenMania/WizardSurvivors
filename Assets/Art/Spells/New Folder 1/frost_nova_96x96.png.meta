@@ -1,0 +1,1171 @@
+fileFormatVersion: 2
+guid: 75b3265f091c2d3409f9955cb49a175c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7357990254432692662
+    second: frost_nova_96x96_0
+  - first:
+      213: -2168316991127799379
+    second: frost_nova_96x96_1
+  - first:
+      213: -7906355993430195389
+    second: frost_nova_96x96_2
+  - first:
+      213: -1789343349124220125
+    second: frost_nova_96x96_3
+  - first:
+      213: 2978118568299283748
+    second: frost_nova_96x96_4
+  - first:
+      213: -7160397124534893821
+    second: frost_nova_96x96_5
+  - first:
+      213: 2196081133574666921
+    second: frost_nova_96x96_6
+  - first:
+      213: 8530391450576844873
+    second: frost_nova_96x96_7
+  - first:
+      213: 6512888532194751126
+    second: frost_nova_96x96_8
+  - first:
+      213: -7689175071629842811
+    second: frost_nova_96x96_9
+  - first:
+      213: 3262246877252108774
+    second: frost_nova_96x96_10
+  - first:
+      213: 3064446593123118151
+    second: frost_nova_96x96_11
+  - first:
+      213: 4141249817372278486
+    second: frost_nova_96x96_12
+  - first:
+      213: -6551655994083586857
+    second: frost_nova_96x96_13
+  - first:
+      213: -132669704447110396
+    second: frost_nova_96x96_14
+  - first:
+      213: -6531456496053825881
+    second: frost_nova_96x96_15
+  - first:
+      213: -1988285286745832059
+    second: frost_nova_96x96_16
+  - first:
+      213: 2842114406615406469
+    second: frost_nova_96x96_17
+  - first:
+      213: -4575057819008935304
+    second: frost_nova_96x96_18
+  - first:
+      213: 5580855996746968264
+    second: frost_nova_96x96_19
+  - first:
+      213: 2642876070418007076
+    second: frost_nova_96x96_20
+  - first:
+      213: 5158520379754517480
+    second: frost_nova_96x96_21
+  - first:
+      213: -3975600046276471322
+    second: frost_nova_96x96_22
+  - first:
+      213: -8931270842448817173
+    second: frost_nova_96x96_23
+  - first:
+      213: 3007777152921276078
+    second: frost_nova_96x96_24
+  - first:
+      213: 5479668700788072747
+    second: frost_nova_96x96_25
+  - first:
+      213: -8137102412727719759
+    second: frost_nova_96x96_26
+  - first:
+      213: -478428581301235547
+    second: frost_nova_96x96_27
+  - first:
+      213: -9177556283113383240
+    second: frost_nova_96x96_28
+  - first:
+      213: 5111544623211576063
+    second: frost_nova_96x96_29
+  - first:
+      213: 2910019985924899348
+    second: frost_nova_96x96_30
+  - first:
+      213: 7586649495184529177
+    second: frost_nova_96x96_31
+  - first:
+      213: -3587813530014565708
+    second: frost_nova_96x96_32
+  - first:
+      213: 7133642474428784524
+    second: frost_nova_96x96_33
+  - first:
+      213: 6161444303203594078
+    second: frost_nova_96x96_34
+  - first:
+      213: 2693588781770046618
+    second: frost_nova_96x96_35
+  - first:
+      213: -7129183746562516623
+    second: frost_nova_96x96_36
+  - first:
+      213: -9117314784744603908
+    second: frost_nova_96x96_37
+  - first:
+      213: -1721345511799634768
+    second: frost_nova_96x96_38
+  - first:
+      213: -7455024431242679601
+    second: frost_nova_96x96_39
+  - first:
+      213: -5626461144104995981
+    second: frost_nova_96x96_40
+  - first:
+      213: -6225749730215595904
+    second: frost_nova_96x96_41
+  - first:
+      213: 2371459916780289832
+    second: frost_nova_96x96_42
+  - first:
+      213: -6071662854855272866
+    second: frost_nova_96x96_43
+  - first:
+      213: -6214368668865415498
+    second: frost_nova_96x96_44
+  - first:
+      213: 4526825850815408348
+    second: frost_nova_96x96_45
+  - first:
+      213: -4827645757746158270
+    second: frost_nova_96x96_46
+  - first:
+      213: 3475802769016733691
+    second: frost_nova_96x96_47
+  - first:
+      213: -2356089205334535384
+    second: frost_nova_96x96_48
+  - first:
+      213: -6275987369338254610
+    second: frost_nova_96x96_49
+  - first:
+      213: 4570261374782980138
+    second: frost_nova_96x96_50
+  - first:
+      213: -3860084294981193769
+    second: frost_nova_96x96_51
+  - first:
+      213: 4063915197645990297
+    second: frost_nova_96x96_52
+  - first:
+      213: -6840927140175927840
+    second: frost_nova_96x96_53
+  - first:
+      213: -1974511734721711463
+    second: frost_nova_96x96_54
+  - first:
+      213: -1071583210998585254
+    second: frost_nova_96x96_55
+  - first:
+      213: -1731804897211497278
+    second: frost_nova_96x96_56
+  - first:
+      213: -6538049488159523450
+    second: frost_nova_96x96_57
+  - first:
+      213: -3867759750268830633
+    second: frost_nova_96x96_58
+  - first:
+      213: 4707860351233920126
+    second: frost_nova_96x96_59
+  - first:
+      213: 546946785637048197
+    second: frost_nova_96x96_60
+  - first:
+      213: 4752733662156342270
+    second: frost_nova_96x96_61
+  - first:
+      213: -264949724822577084
+    second: frost_nova_96x96_62
+  - first:
+      213: -2644787424629889280
+    second: frost_nova_96x96_63
+  - first:
+      213: 7278465412402834481
+    second: frost_nova_96x96_64
+  - first:
+      213: -2942269542948202924
+    second: frost_nova_96x96_65
+  - first:
+      213: 7438699843239870018
+    second: frost_nova_96x96_66
+  - first:
+      213: 1333761239694509399
+    second: frost_nova_96x96_67
+  - first:
+      213: 5830007907171754715
+    second: frost_nova_96x96_68
+  - first:
+      213: -8321334711055556173
+    second: frost_nova_96x96_69
+  - first:
+      213: 1628328871352096944
+    second: frost_nova_96x96_70
+  - first:
+      213: -4516629139653831850
+    second: frost_nova_96x96_71
+  - first:
+      213: 1785717775801185937
+    second: frost_nova_96x96_72
+  - first:
+      213: 6002923221130402612
+    second: frost_nova_96x96_73
+  - first:
+      213: 1187340514300517020
+    second: frost_nova_96x96_74
+  - first:
+      213: -5671829064510163056
+    second: frost_nova_96x96_75
+  - first:
+      213: 9120893932654547423
+    second: frost_nova_96x96_76
+  - first:
+      213: 4590101821275517754
+    second: frost_nova_96x96_77
+  - first:
+      213: -7220230965448123488
+    second: frost_nova_96x96_78
+  - first:
+      213: -4860998876015193485
+    second: frost_nova_96x96_79
+  - first:
+      213: 7888100442777481350
+    second: frost_nova_96x96_80
+  - first:
+      213: 2626352231454377884
+    second: frost_nova_96x96_81
+  - first:
+      213: 8307439598097058866
+    second: frost_nova_96x96_82
+  - first:
+      213: 1875972772740109407
+    second: frost_nova_96x96_83
+  - first:
+      213: 4438742687471533550
+    second: frost_nova_96x96_84
+  - first:
+      213: -2175843167904451405
+    second: frost_nova_96x96_85
+  - first:
+      213: -132236774867622250
+    second: frost_nova_96x96_86
+  - first:
+      213: -7211437109378134902
+    second: frost_nova_96x96_87
+  - first:
+      213: -5377515855200330054
+    second: frost_nova_96x96_88
+  - first:
+      213: 5082410198734915809
+    second: frost_nova_96x96_89
+  - first:
+      213: -313784696234446794
+    second: frost_nova_96x96_90
+  - first:
+      213: 8490506315287832893
+    second: frost_nova_96x96_91
+  - first:
+      213: 2149387737110677630
+    second: frost_nova_96x96_92
+  - first:
+      213: -8189657357624353154
+    second: frost_nova_96x96_93
+  - first:
+      213: 1858207465279282540
+    second: frost_nova_96x96_94
+  - first:
+      213: -7641336165870362255
+    second: frost_nova_96x96_95
+  - first:
+      213: -5419853489510043721
+    second: frost_nova_96x96_96
+  - first:
+      213: 3253151169338464997
+    second: frost_nova_96x96_97
+  - first:
+      213: -5633786505747238701
+    second: frost_nova_96x96_98
+  - first:
+      213: 2476472261732952964
+    second: frost_nova_96x96_99
+  - first:
+      213: 1784947932001706571
+    second: frost_nova_96x96_100
+  - first:
+      213: 1083480493806837584
+    second: frost_nova_96x96_101
+  - first:
+      213: 7871303040097114889
+    second: frost_nova_96x96_102
+  - first:
+      213: 4119993286244073988
+    second: frost_nova_96x96_103
+  - first:
+      213: -2796234306891697588
+    second: frost_nova_96x96_104
+  - first:
+      213: 8967069604460570063
+    second: frost_nova_96x96_105
+  - first:
+      213: 3685337433951569672
+    second: frost_nova_96x96_106
+  - first:
+      213: 3695283511532814510
+    second: frost_nova_96x96_107
+  - first:
+      213: 4603514446762156416
+    second: frost_nova_96x96_108
+  - first:
+      213: 1059871566185058542
+    second: frost_nova_96x96_109
+  - first:
+      213: -8773991618404570163
+    second: frost_nova_96x96_110
+  - first:
+      213: 5819520593789632107
+    second: frost_nova_96x96_111
+  - first:
+      213: -4983478244307578385
+    second: frost_nova_96x96_112
+  - first:
+      213: -2588919273772216268
+    second: frost_nova_96x96_113
+  - first:
+      213: -1227093080661524583
+    second: frost_nova_96x96_114
+  - first:
+      213: -97153096434042385
+    second: frost_nova_96x96_115
+  - first:
+      213: -4444643687110539089
+    second: frost_nova_96x96_116
+  - first:
+      213: 3481173460695817481
+    second: frost_nova_96x96_117
+  - first:
+      213: -9195387162204194927
+    second: frost_nova_96x96_118
+  - first:
+      213: 7183295563168444428
+    second: frost_nova_96x96_119
+  - first:
+      213: -2579604456806622857
+    second: frost_nova_96x96_120
+  - first:
+      213: -7868021059962755681
+    second: frost_nova_96x96_121
+  - first:
+      213: 3807810565632242375
+    second: frost_nova_96x96_122
+  - first:
+      213: -8856533859163222890
+    second: frost_nova_96x96_123
+  - first:
+      213: -7740069922263761892
+    second: frost_nova_96x96_124
+  - first:
+      213: 1990679108189794527
+    second: frost_nova_96x96_125
+  - first:
+      213: 7151522095336862373
+    second: frost_nova_96x96_126
+  - first:
+      213: -2465073644669139082
+    second: frost_nova_96x96_127
+  - first:
+      213: 1164651882501973091
+    second: frost_nova_96x96_128
+  - first:
+      213: 4306003319611679839
+    second: frost_nova_96x96_129
+  - first:
+      213: -2938867777168780171
+    second: frost_nova_96x96_130
+  - first:
+      213: -4603077222839845501
+    second: frost_nova_96x96_131
+  - first:
+      213: -3788811338722278882
+    second: frost_nova_96x96_132
+  - first:
+      213: -4280656741388144685
+    second: frost_nova_96x96_133
+  - first:
+      213: -4241854483148321837
+    second: frost_nova_96x96_134
+  - first:
+      213: 1416308722632328874
+    second: frost_nova_96x96_135
+  - first:
+      213: 428803000920880465
+    second: frost_nova_96x96_136
+  - first:
+      213: 6227359463712449013
+    second: frost_nova_96x96_137
+  - first:
+      213: -9105351210023923896
+    second: frost_nova_96x96_138
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frost_nova_96x96_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 400
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46d0cf09da23e990800000000000000
+      internalID: -7357990254432692662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 396
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9326f4f2798e1e0800000000000000
+      internalID: -2168316991127799379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 394
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34300d71d1bf64290800000000000000
+      internalID: -7906355993430195389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 393
+        width: 63
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b3e3e44b9fa27e0800000000000000
+      internalID: -1789343349124220125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_4
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 392
+        width: 67
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42549722f07645920800000000000000
+      internalID: 2978118568299283748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_5
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 291
+        width: 85
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3038e5da0c821ac90800000000000000
+      internalID: -7160397124534893821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 296
+        width: 71
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94879ae04d9026670800000000000000
+      internalID: 8530391450576844873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_8
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 291
+        width: 74
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692fe2ffc9d626a50800000000000000
+      internalID: 6512888532194751126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_9
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 287
+        width: 85
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586e6b7e2009a4590800000000000000
+      internalID: -7689175071629842811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 285
+        width: 85
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e14d303044d54d20800000000000000
+      internalID: 3262246877252108774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 195
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e391e154feb69740800000000000000
+      internalID: 5158520379754517480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_22
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 190
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e51aa052d4d3d8c0800000000000000
+      internalID: -3975600046276471322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_23
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 189
+        width: 91
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3d80b1d70cd0480800000000000000
+      internalID: -8931270842448817173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_24
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 182
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae886b7265cdb920800000000000000
+      internalID: 3007777152921276078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 185
+        width: 79
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21ac4d96a1bb0c40800000000000000
+      internalID: 5479668700788072747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_26
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 94
+        width: 81
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8e364c774331f80800000000000000
+      internalID: -8137102412727719759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 93
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a055297db74c59f0800000000000000
+      internalID: -478428581301235547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_28
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 92
+        width: 84
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba5fde6f25c2a080800000000000000
+      internalID: -9177556283113383240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_29
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 90
+        width: 81
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa7510b0cadfe640800000000000000
+      internalID: 5111544623211576063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_30
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 93
+        width: 83
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412475e52c7726820800000000000000
+      internalID: 2910019985924899348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_31
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 6
+        width: 84
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917ded32581394960800000000000000
+      internalID: 7586649495184529177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_nova_96x96_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 5
+        width: 89
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba342f7a96853ec0800000000000000
+      internalID: -3587813530014565708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1f9d88b691e2aad4596a4bb37074abd9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frost_nova_96x96_0: -7357990254432692662
+      frost_nova_96x96_1: -2168316991127799379
+      frost_nova_96x96_10: 3262246877252108774
+      frost_nova_96x96_100: 1784947932001706571
+      frost_nova_96x96_101: 1083480493806837584
+      frost_nova_96x96_102: 7871303040097114889
+      frost_nova_96x96_103: 4119993286244073988
+      frost_nova_96x96_104: -2796234306891697588
+      frost_nova_96x96_105: 8967069604460570063
+      frost_nova_96x96_106: 3685337433951569672
+      frost_nova_96x96_107: 3695283511532814510
+      frost_nova_96x96_108: 4603514446762156416
+      frost_nova_96x96_109: 1059871566185058542
+      frost_nova_96x96_11: 3064446593123118151
+      frost_nova_96x96_110: -8773991618404570163
+      frost_nova_96x96_111: 5819520593789632107
+      frost_nova_96x96_112: -4983478244307578385
+      frost_nova_96x96_113: -2588919273772216268
+      frost_nova_96x96_114: -1227093080661524583
+      frost_nova_96x96_115: -97153096434042385
+      frost_nova_96x96_116: -4444643687110539089
+      frost_nova_96x96_117: 3481173460695817481
+      frost_nova_96x96_118: -9195387162204194927
+      frost_nova_96x96_119: 7183295563168444428
+      frost_nova_96x96_12: 4141249817372278486
+      frost_nova_96x96_120: -2579604456806622857
+      frost_nova_96x96_121: -7868021059962755681
+      frost_nova_96x96_122: 3807810565632242375
+      frost_nova_96x96_123: -8856533859163222890
+      frost_nova_96x96_124: -7740069922263761892
+      frost_nova_96x96_125: 1990679108189794527
+      frost_nova_96x96_126: 7151522095336862373
+      frost_nova_96x96_127: -2465073644669139082
+      frost_nova_96x96_128: 1164651882501973091
+      frost_nova_96x96_129: 4306003319611679839
+      frost_nova_96x96_13: -6551655994083586857
+      frost_nova_96x96_130: -2938867777168780171
+      frost_nova_96x96_131: -4603077222839845501
+      frost_nova_96x96_132: -3788811338722278882
+      frost_nova_96x96_133: -4280656741388144685
+      frost_nova_96x96_134: -4241854483148321837
+      frost_nova_96x96_135: 1416308722632328874
+      frost_nova_96x96_136: 428803000920880465
+      frost_nova_96x96_137: 6227359463712449013
+      frost_nova_96x96_138: -9105351210023923896
+      frost_nova_96x96_139: 158258429
+      frost_nova_96x96_14: -132669704447110396
+      frost_nova_96x96_15: -6531456496053825881
+      frost_nova_96x96_16: -1988285286745832059
+      frost_nova_96x96_17: 2842114406615406469
+      frost_nova_96x96_18: -4575057819008935304
+      frost_nova_96x96_19: 5580855996746968264
+      frost_nova_96x96_2: -7906355993430195389
+      frost_nova_96x96_20: 2642876070418007076
+      frost_nova_96x96_21: 5158520379754517480
+      frost_nova_96x96_22: -3975600046276471322
+      frost_nova_96x96_23: -8931270842448817173
+      frost_nova_96x96_24: 3007777152921276078
+      frost_nova_96x96_25: 5479668700788072747
+      frost_nova_96x96_26: -8137102412727719759
+      frost_nova_96x96_27: -478428581301235547
+      frost_nova_96x96_28: -9177556283113383240
+      frost_nova_96x96_29: 5111544623211576063
+      frost_nova_96x96_3: -1789343349124220125
+      frost_nova_96x96_30: 2910019985924899348
+      frost_nova_96x96_31: 7586649495184529177
+      frost_nova_96x96_32: -3587813530014565708
+      frost_nova_96x96_33: 7133642474428784524
+      frost_nova_96x96_34: 6161444303203594078
+      frost_nova_96x96_35: 2693588781770046618
+      frost_nova_96x96_36: -7129183746562516623
+      frost_nova_96x96_37: -9117314784744603908
+      frost_nova_96x96_38: -1721345511799634768
+      frost_nova_96x96_39: -7455024431242679601
+      frost_nova_96x96_4: 2978118568299283748
+      frost_nova_96x96_40: -5626461144104995981
+      frost_nova_96x96_41: -6225749730215595904
+      frost_nova_96x96_42: 2371459916780289832
+      frost_nova_96x96_43: -6071662854855272866
+      frost_nova_96x96_44: -6214368668865415498
+      frost_nova_96x96_45: 4526825850815408348
+      frost_nova_96x96_46: -4827645757746158270
+      frost_nova_96x96_47: 3475802769016733691
+      frost_nova_96x96_48: -2356089205334535384
+      frost_nova_96x96_49: -6275987369338254610
+      frost_nova_96x96_5: -7160397124534893821
+      frost_nova_96x96_50: 4570261374782980138
+      frost_nova_96x96_51: -3860084294981193769
+      frost_nova_96x96_52: 4063915197645990297
+      frost_nova_96x96_53: -6840927140175927840
+      frost_nova_96x96_54: -1974511734721711463
+      frost_nova_96x96_55: -1071583210998585254
+      frost_nova_96x96_56: -1731804897211497278
+      frost_nova_96x96_57: -6538049488159523450
+      frost_nova_96x96_58: -3867759750268830633
+      frost_nova_96x96_59: 4707860351233920126
+      frost_nova_96x96_6: 2196081133574666921
+      frost_nova_96x96_60: 546946785637048197
+      frost_nova_96x96_61: 4752733662156342270
+      frost_nova_96x96_62: -264949724822577084
+      frost_nova_96x96_63: -2644787424629889280
+      frost_nova_96x96_64: 7278465412402834481
+      frost_nova_96x96_65: -2942269542948202924
+      frost_nova_96x96_66: 7438699843239870018
+      frost_nova_96x96_67: 1333761239694509399
+      frost_nova_96x96_68: 5830007907171754715
+      frost_nova_96x96_69: -8321334711055556173
+      frost_nova_96x96_7: 8530391450576844873
+      frost_nova_96x96_70: 1628328871352096944
+      frost_nova_96x96_71: -4516629139653831850
+      frost_nova_96x96_72: 1785717775801185937
+      frost_nova_96x96_73: 6002923221130402612
+      frost_nova_96x96_74: 1187340514300517020
+      frost_nova_96x96_75: -5671829064510163056
+      frost_nova_96x96_76: 9120893932654547423
+      frost_nova_96x96_77: 4590101821275517754
+      frost_nova_96x96_78: -7220230965448123488
+      frost_nova_96x96_79: -4860998876015193485
+      frost_nova_96x96_8: 6512888532194751126
+      frost_nova_96x96_80: 7888100442777481350
+      frost_nova_96x96_81: 2626352231454377884
+      frost_nova_96x96_82: 8307439598097058866
+      frost_nova_96x96_83: 1875972772740109407
+      frost_nova_96x96_84: 4438742687471533550
+      frost_nova_96x96_85: -2175843167904451405
+      frost_nova_96x96_86: -132236774867622250
+      frost_nova_96x96_87: -7211437109378134902
+      frost_nova_96x96_88: -5377515855200330054
+      frost_nova_96x96_89: 5082410198734915809
+      frost_nova_96x96_9: -7689175071629842811
+      frost_nova_96x96_90: -313784696234446794
+      frost_nova_96x96_91: 8490506315287832893
+      frost_nova_96x96_92: 2149387737110677630
+      frost_nova_96x96_93: -8189657357624353154
+      frost_nova_96x96_94: 1858207465279282540
+      frost_nova_96x96_95: -7641336165870362255
+      frost_nova_96x96_96: -5419853489510043721
+      frost_nova_96x96_97: 3253151169338464997
+      frost_nova_96x96_98: -5633786505747238701
+      frost_nova_96x96_99: 2476472261732952964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

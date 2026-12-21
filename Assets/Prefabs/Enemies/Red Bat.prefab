@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 40057040548359505}
   - component: {fileID: -2434382599004860541}
   - component: {fileID: -8459354610253547046}
+  - component: {fileID: 824687601382711068}
   m_Layer: 0
   m_Name: Red Bat
   m_TagString: Enemy
@@ -193,7 +194,9 @@ MonoBehaviour:
   currentMoveSpeed: 0
   currentHealth: 0
   currentDamage: 0
+  currentElement: 0
   despawnDistance: 20
+  dealsContactDamage: 1
 --- !u!114 &-8459354610253547046
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -208,5 +211,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExperienceDrop
   drops:
   - name: blueExperience
-    prefab: {fileID: 5257465303667546224, guid: e357d3cfe0eda764c9862dfce04f0dd5, type: 3}
+    prefab: {fileID: 5257465303667546224, guid: 61ae15ffcc9fc5541bcd25e6aef41aaa, type: 3}
     dropRate: 100
+--- !u!114 &824687601382711068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7432616817929650736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de3c8a52e8714b742ab271eee41340b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHitFeedback
+  sr: {fileID: 0}
+  flashMaterial: {fileID: 2100000, guid: 31174c85435708445ad63a77a855f622, type: 2}
+  flashTime: 0.08
+  effects:
+  - element: 2
+    prefab: {fileID: 4349099279817876744, guid: 4cf58e2de19716b4a86a34a782982337, type: 3}
+    lifetime: 0.5
+  - element: 1
+    prefab: {fileID: 4349099279817876744, guid: 3b53fc05abadd454fafafb1d0f1091dd, type: 3}
+    lifetime: 0.5

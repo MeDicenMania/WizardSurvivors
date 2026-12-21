@@ -17,7 +17,10 @@ public class EnemyScriptableOjbects : ScriptableObject
      float damage;
     public float Damage { get => damage; private set => damage = value; }
 
+    [SerializeField]
+    Element element;
 
+    public Element Element { get => element; private set => element = value; }
 
 
 }

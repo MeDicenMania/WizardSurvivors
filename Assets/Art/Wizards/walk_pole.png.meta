@@ -1,0 +1,5122 @@
+fileFormatVersion: 2
+guid: ad7a110295ff9d240b5c6fb1a7b82cbc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7247775491482993170
+    second: walk_pole_0
+  - first:
+      213: -9134489540727678329
+    second: walk_pole_1
+  - first:
+      213: -8910260884404045305
+    second: walk_pole_2
+  - first:
+      213: -1506651331998597670
+    second: walk_pole_3
+  - first:
+      213: -1098938673864138808
+    second: walk_pole_4
+  - first:
+      213: 4197988194180447226
+    second: walk_pole_5
+  - first:
+      213: -7198201544374228005
+    second: walk_pole_6
+  - first:
+      213: 6570010025656324874
+    second: walk_pole_7
+  - first:
+      213: 2427954662374449444
+    second: walk_pole_8
+  - first:
+      213: -4901398962238439308
+    second: walk_pole_9
+  - first:
+      213: 7696988420564647211
+    second: walk_pole_10
+  - first:
+      213: 8312794007425555835
+    second: walk_pole_11
+  - first:
+      213: 3117952219490502759
+    second: walk_pole_12
+  - first:
+      213: -487034713643786803
+    second: walk_pole_13
+  - first:
+      213: -8571625462004843695
+    second: walk_pole_14
+  - first:
+      213: 828797525748382549
+    second: walk_pole_15
+  - first:
+      213: -8172928229810057099
+    second: walk_pole_16
+  - first:
+      213: 5202277577141367468
+    second: walk_pole_17
+  - first:
+      213: 4741968704298806041
+    second: walk_pole_18
+  - first:
+      213: -1467118958192804483
+    second: walk_pole_19
+  - first:
+      213: 5533548425173590400
+    second: walk_pole_20
+  - first:
+      213: 2743765971334825677
+    second: walk_pole_21
+  - first:
+      213: -4277544572396062388
+    second: walk_pole_22
+  - first:
+      213: -7154736214107703101
+    second: walk_pole_23
+  - first:
+      213: 8081343739841196538
+    second: walk_pole_24
+  - first:
+      213: 2163784499592119764
+    second: walk_pole_25
+  - first:
+      213: -1197071700109861822
+    second: walk_pole_26
+  - first:
+      213: -6312751802523199952
+    second: walk_pole_27
+  - first:
+      213: -2826699206686897128
+    second: walk_pole_28
+  - first:
+      213: 7433091565484530180
+    second: walk_pole_29
+  - first:
+      213: 4928704625745950355
+    second: walk_pole_30
+  - first:
+      213: 1981715112763763055
+    second: walk_pole_31
+  - first:
+      213: -6195688129829358179
+    second: walk_pole_32
+  - first:
+      213: -4593977376826338828
+    second: walk_pole_33
+  - first:
+      213: -8008481012058749977
+    second: walk_pole_34
+  - first:
+      213: 3837223049100813531
+    second: walk_pole_35
+  - first:
+      213: -1974909410583858564
+    second: walk_pole_36
+  - first:
+      213: -1420529987059677070
+    second: walk_pole_37
+  - first:
+      213: 3015499581414443826
+    second: walk_pole_38
+  - first:
+      213: -1720564427455674060
+    second: walk_pole_39
+  - first:
+      213: -6128461435096430412
+    second: walk_pole_40
+  - first:
+      213: 5784743671125544047
+    second: walk_pole_41
+  - first:
+      213: 3652625810859375533
+    second: walk_pole_42
+  - first:
+      213: -7343505850224312975
+    second: walk_pole_43
+  - first:
+      213: -7539235849816413275
+    second: walk_pole_44
+  - first:
+      213: 6291201572052925235
+    second: walk_pole_45
+  - first:
+      213: -8363778387684876219
+    second: walk_pole_46
+  - first:
+      213: -1897455085053372235
+    second: walk_pole_47
+  - first:
+      213: 271227990493060257
+    second: walk_pole_48
+  - first:
+      213: 5266838396386547789
+    second: walk_pole_49
+  - first:
+      213: -5022806513372291950
+    second: walk_pole_50
+  - first:
+      213: -6729003552920091282
+    second: walk_pole_51
+  - first:
+      213: 1676703527449032781
+    second: walk_pole_52
+  - first:
+      213: 8930394684445230702
+    second: walk_pole_53
+  - first:
+      213: -9186293253182518103
+    second: walk_pole_54
+  - first:
+      213: -7051209818398891943
+    second: walk_pole_55
+  - first:
+      213: -2578553250743301179
+    second: walk_pole_56
+  - first:
+      213: -3408901290855335073
+    second: walk_pole_57
+  - first:
+      213: 1630551118247856745
+    second: walk_pole_58
+  - first:
+      213: 170609505419104235
+    second: walk_pole_59
+  - first:
+      213: 811926026091744182
+    second: walk_pole_60
+  - first:
+      213: -3936632465447772341
+    second: walk_pole_61
+  - first:
+      213: -5093323254189242548
+    second: walk_pole_62
+  - first:
+      213: 3471937594559950097
+    second: walk_pole_63
+  - first:
+      213: 2687878408806083397
+    second: walk_pole_64
+  - first:
+      213: -485040820309401062
+    second: walk_pole_65
+  - first:
+      213: 6858587841911162561
+    second: walk_pole_66
+  - first:
+      213: 8410032450326679176
+    second: walk_pole_67
+  - first:
+      213: 2818857796182293399
+    second: walk_pole_68
+  - first:
+      213: -4932334740905532059
+    second: walk_pole_69
+  - first:
+      213: 9047923340990283906
+    second: walk_pole_70
+  - first:
+      213: -4012244998677123669
+    second: walk_pole_71
+  - first:
+      213: -6899853189063479803
+    second: walk_pole_72
+  - first:
+      213: 5205902425972568142
+    second: walk_pole_73
+  - first:
+      213: -7114329234998812872
+    second: walk_pole_74
+  - first:
+      213: 1142954627900435278
+    second: walk_pole_75
+  - first:
+      213: -4603513500606404894
+    second: walk_pole_76
+  - first:
+      213: 1029059993430730026
+    second: walk_pole_77
+  - first:
+      213: -8554215214210178715
+    second: walk_pole_78
+  - first:
+      213: -3010181828094750571
+    second: walk_pole_79
+  - first:
+      213: -6833738758761222367
+    second: walk_pole_80
+  - first:
+      213: -6344834600243691222
+    second: walk_pole_81
+  - first:
+      213: 1153532866880470012
+    second: walk_pole_82
+  - first:
+      213: 6675941775536109204
+    second: walk_pole_83
+  - first:
+      213: 8424571425619024666
+    second: walk_pole_84
+  - first:
+      213: 6691423284710694032
+    second: walk_pole_85
+  - first:
+      213: -2552144506551602017
+    second: walk_pole_86
+  - first:
+      213: -8358899741275348178
+    second: walk_pole_87
+  - first:
+      213: 5077287031915044916
+    second: walk_pole_88
+  - first:
+      213: 7507247303150381726
+    second: walk_pole_89
+  - first:
+      213: 1153707664282992051
+    second: walk_pole_90
+  - first:
+      213: -1233382684742724697
+    second: walk_pole_91
+  - first:
+      213: -1895353090268340307
+    second: walk_pole_92
+  - first:
+      213: -1918671303179738580
+    second: walk_pole_93
+  - first:
+      213: -3079917071156828498
+    second: walk_pole_94
+  - first:
+      213: 5456105459805126479
+    second: walk_pole_95
+  - first:
+      213: 7108058215499288051
+    second: walk_pole_96
+  - first:
+      213: -1745676430009663347
+    second: walk_pole_97
+  - first:
+      213: 3154205735075060161
+    second: walk_pole_98
+  - first:
+      213: -1428178840991279937
+    second: walk_pole_99
+  - first:
+      213: 4455423386067936054
+    second: walk_pole_100
+  - first:
+      213: 5832968311388883291
+    second: walk_pole_101
+  - first:
+      213: -7754516607486740603
+    second: walk_pole_102
+  - first:
+      213: 1796161579248636834
+    second: walk_pole_103
+  - first:
+      213: 2487723839718419365
+    second: walk_pole_104
+  - first:
+      213: -7188967333291102926
+    second: walk_pole_105
+  - first:
+      213: 3270076788497209645
+    second: walk_pole_106
+  - first:
+      213: -593580237821166011
+    second: walk_pole_107
+  - first:
+      213: 4469886127889965644
+    second: walk_pole_108
+  - first:
+      213: 7447538621451365141
+    second: walk_pole_109
+  - first:
+      213: -4025306955680006706
+    second: walk_pole_110
+  - first:
+      213: 1552643412657156964
+    second: walk_pole_111
+  - first:
+      213: 4029995044149299686
+    second: walk_pole_112
+  - first:
+      213: -5464695335359181072
+    second: walk_pole_113
+  - first:
+      213: 5353796850233042118
+    second: walk_pole_114
+  - first:
+      213: 4861481737537394401
+    second: walk_pole_115
+  - first:
+      213: 3069418607948722390
+    second: walk_pole_116
+  - first:
+      213: -4330477821215844457
+    second: walk_pole_117
+  - first:
+      213: -2862483705117877979
+    second: walk_pole_118
+  - first:
+      213: 765240373226419589
+    second: walk_pole_119
+  - first:
+      213: -4127482509578647221
+    second: walk_pole_120
+  - first:
+      213: -7663573488797867279
+    second: walk_pole_121
+  - first:
+      213: -2349500348423432860
+    second: walk_pole_122
+  - first:
+      213: -1983744699505014366
+    second: walk_pole_123
+  - first:
+      213: -5956890712914974664
+    second: walk_pole_124
+  - first:
+      213: -8138143589347642751
+    second: walk_pole_125
+  - first:
+      213: 1398388610290071377
+    second: walk_pole_126
+  - first:
+      213: 802694988183426631
+    second: walk_pole_127
+  - first:
+      213: 4423264479723035478
+    second: walk_pole_128
+  - first:
+      213: 2327394480071516932
+    second: walk_pole_129
+  - first:
+      213: -1705707441385882656
+    second: walk_pole_130
+  - first:
+      213: -5925551392092246853
+    second: walk_pole_131
+  - first:
+      213: 8404099112558690137
+    second: walk_pole_132
+  - first:
+      213: -3892710686408834884
+    second: walk_pole_133
+  - first:
+      213: 7738238393709964636
+    second: walk_pole_134
+  - first:
+      213: 3676291733274874546
+    second: walk_pole_135
+  - first:
+      213: 732945675695646217
+    second: walk_pole_136
+  - first:
+      213: 2275002578291740840
+    second: walk_pole_137
+  - first:
+      213: 7440074897148851930
+    second: walk_pole_138
+  - first:
+      213: 5315878387365388129
+    second: walk_pole_139
+  - first:
+      213: -5654714021126402237
+    second: walk_pole_140
+  - first:
+      213: 19457913952318300
+    second: walk_pole_141
+  - first:
+      213: -8336869586374519655
+    second: walk_pole_142
+  - first:
+      213: -3119304484070541408
+    second: walk_pole_143
+  - first:
+      213: 2488692754334881193
+    second: walk_pole_144
+  - first:
+      213: -5345647385739118673
+    second: walk_pole_145
+  - first:
+      213: -1531012586691990320
+    second: walk_pole_146
+  - first:
+      213: -2027409919991615929
+    second: walk_pole_147
+  - first:
+      213: -3579984235187301179
+    second: walk_pole_148
+  - first:
+      213: 8128212010015022824
+    second: walk_pole_149
+  - first:
+      213: 4671558631447414110
+    second: walk_pole_150
+  - first:
+      213: -6660205585672058342
+    second: walk_pole_151
+  - first:
+      213: 6114979209926984688
+    second: walk_pole_152
+  - first:
+      213: -3865019670214798418
+    second: walk_pole_153
+  - first:
+      213: -1312154217661635420
+    second: walk_pole_154
+  - first:
+      213: -879810880435805102
+    second: walk_pole_155
+  - first:
+      213: 7672749474652320200
+    second: walk_pole_156
+  - first:
+      213: -4223081210313814480
+    second: walk_pole_157
+  - first:
+      213: 3792608315184319531
+    second: walk_pole_158
+  - first:
+      213: 4091655167643929246
+    second: walk_pole_159
+  - first:
+      213: 11957233718457955
+    second: walk_pole_160
+  - first:
+      213: -1836672273801852101
+    second: walk_pole_161
+  - first:
+      213: 736988812347471605
+    second: walk_pole_162
+  - first:
+      213: -1552234275830705905
+    second: walk_pole_163
+  - first:
+      213: 1520534411252421807
+    second: walk_pole_164
+  - first:
+      213: 7490200050170344915
+    second: walk_pole_165
+  - first:
+      213: -2508799314784561910
+    second: walk_pole_166
+  - first:
+      213: 5747338102249481619
+    second: walk_pole_167
+  - first:
+      213: -5687778269548360291
+    second: walk_pole_168
+  - first:
+      213: 2811730644394103402
+    second: walk_pole_169
+  - first:
+      213: -258699497459566193
+    second: walk_pole_170
+  - first:
+      213: -3408676476485476777
+    second: walk_pole_171
+  - first:
+      213: -9135360327005246098
+    second: walk_pole_172
+  - first:
+      213: 3017736398852903185
+    second: walk_pole_173
+  - first:
+      213: 6010538622611124826
+    second: walk_pole_174
+  - first:
+      213: -3162222015203507772
+    second: walk_pole_175
+  - first:
+      213: -8000830314893743339
+    second: walk_pole_176
+  - first:
+      213: 8444438525250285615
+    second: walk_pole_177
+  - first:
+      213: 6324927618620414197
+    second: walk_pole_178
+  - first:
+      213: 5380703649952070833
+    second: walk_pole_179
+  - first:
+      213: -7446840900084369667
+    second: walk_pole_180
+  - first:
+      213: 5372295296281674075
+    second: walk_pole_181
+  - first:
+      213: 8664360231880730988
+    second: walk_pole_182
+  - first:
+      213: -7342194545083997467
+    second: walk_pole_183
+  - first:
+      213: 7850925222558428517
+    second: walk_pole_184
+  - first:
+      213: -6732960119152414516
+    second: walk_pole_185
+  - first:
+      213: -5637905738606387263
+    second: walk_pole_186
+  - first:
+      213: -7739365541353583889
+    second: walk_pole_187
+  - first:
+      213: 8876513468057244065
+    second: walk_pole_188
+  - first:
+      213: -5466369684037879800
+    second: walk_pole_189
+  - first:
+      213: 7250478137109086493
+    second: walk_pole_190
+  - first:
+      213: -6408560413585517280
+    second: walk_pole_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 38
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walk_pole_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1950
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedbf52479aba6b90800000000000000
+      internalID: -7247775491482993170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1949
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ad768c826cb3180800000000000000
+      internalID: -9134489540727678329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1948
+        width: 37
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70af9092fe4685480800000000000000
+      internalID: -8910260884404045305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_3
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1948
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addbadb989c471be0800000000000000
+      internalID: -1506651331998597670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_4
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1945
+        width: 37
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf936a3919cfb0f0800000000000000
+      internalID: -1098938673864138808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_5
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1948
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbb86d4500424a30800000000000000
+      internalID: 4197988194180447226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_6
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1950
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbe7e545d9da1c90800000000000000
+      internalID: -7198201544374228005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1949
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0310061f4d5d2b50800000000000000
+      internalID: 6570010025656324874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_8
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1948
+        width: 36
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421259dc6e3d1b120800000000000000
+      internalID: 2427954662374449444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_9
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1948
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4704f41dc9bbafbb0800000000000000
+      internalID: -4901398962238439308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_10
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1945
+        width: 36
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dfc08203231da60800000000000000
+      internalID: 7696988420564647211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_11
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1947
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d989f4b1afc5370800000000000000
+      internalID: 8312794007425555835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_12
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1823
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7684f552601354b20800000000000000
+      internalID: 3117952219490502759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1821
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd5af32284bd39f0800000000000000
+      internalID: -487034713643786803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1820
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf1858e087b0980800000000000000
+      internalID: -8571625462004843695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_15
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1819
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b74f065fa708b00800000000000000
+      internalID: 828797525748382549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_16
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1817
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570d867b31de39e80800000000000000
+      internalID: -8172928229810057099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_17
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1819
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2bd70c4e3323840800000000000000
+      internalID: 5202277577141367468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_18
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1821
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91befbb996bdec140800000000000000
+      internalID: 4741968704298806041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_19
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1822
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d3da5a41fb3abe0800000000000000
+      internalID: -1467118958192804483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_20
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1821
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081e4e589fc1bcc40800000000000000
+      internalID: 5533548425173590400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_21
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1820
+        width: 37
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc687342d90d31620800000000000000
+      internalID: 2743765971334825677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_22
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1818
+        width: 38
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49be63ffdb13a4c0800000000000000
+      internalID: -4277544572396062388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_23
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1820
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8bc78125545bc90800000000000000
+      internalID: -7154736214107703101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_24
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1695
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1bf098053b62070800000000000000
+      internalID: 8081343739841196538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_25
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1693
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d54fa4c98e470e10800000000000000
+      internalID: 2163784499592119764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_26
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1692
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c574091a5236fe0800000000000000
+      internalID: -1197071700109861822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1692
+        width: 36
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036d5679ea99468a0800000000000000
+      internalID: -6312751802523199952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_28
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1690
+        width: 36
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c8c8a4c0c85c8d0800000000000000
+      internalID: -2826699206686897128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_29
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1691
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a58a78565a72760800000000000000
+      internalID: 7433091565484530180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_30
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1693
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39679646eb6466440800000000000000
+      internalID: 4928704625745950355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_31
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1695
+        width: 34
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69ae4e3567708b10800000000000000
+      internalID: 1981715112763763055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_32
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1695
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95ba6ad87e740aa0800000000000000
+      internalID: -6195688129829358179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_33
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1694
+        width: 37
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1d51c6ae9ee30c0800000000000000
+      internalID: -4593977376826338828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_34
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1692
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e307c543f82cd090800000000000000
+      internalID: -8008481012058749977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_35
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1694
+        width: 37
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4689d580e804530800000000000000
+      internalID: 3837223049100813531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_36
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1567
+        width: 31
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72b296ca56b794e0800000000000000
+      internalID: -1974909410583858564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_37
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1565
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2788488c083494ce0800000000000000
+      internalID: -1420529987059677070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_38
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1566
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b0c8a74e439d920800000000000000
+      internalID: 3015499581414443826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_39
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1565
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439c458e4c35f18e0800000000000000
+      internalID: -1720564427455674060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_40
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1564
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b885657bc453faa0800000000000000
+      internalID: -6128461435096430412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_41
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1565
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c802258b9874050800000000000000
+      internalID: 5784743671125544047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_42
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1565
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab32b192dbb0b230800000000000000
+      internalID: 3652625810859375533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_43
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1566
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d70673650a61a90800000000000000
+      internalID: -7343505850224312975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_44
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1567
+        width: 37
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab6dcd60f04f5790800000000000000
+      internalID: -7539235849816413275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_45
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1568
+        width: 41
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bf7906f76de4750800000000000000
+      internalID: 6291201572052925235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_46
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1567
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54024fd9ed3edeb80800000000000000
+      internalID: -8363778387684876219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_47
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1568
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8922e37a2eaa5e0800000000000000
+      internalID: -1897455085053372235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_48
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1439
+        width: 31
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac5b7a9b6893c300800000000000000
+      internalID: 271227990493060257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_49
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1439
+        width: 32
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48120add91971940800000000000000
+      internalID: 5266838396386547789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_50
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1440
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c1dea86186b4ab0800000000000000
+      internalID: -5022806513372291950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_51
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1439
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e654bdf9be6cd92a0800000000000000
+      internalID: -6729003552920091282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_52
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1438
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d487e3389f8d44710800000000000000
+      internalID: 1676703527449032781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_53
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 1438
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66056676a22feb70800000000000000
+      internalID: 8930394684445230702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_54
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1438
+        width: 30
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac0d7115fab38080800000000000000
+      internalID: -9186293253182518103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_55
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1438
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95066917702152e90800000000000000
+      internalID: -7051209818398891943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_56
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1438
+        width: 36
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb440fea73273cd0800000000000000
+      internalID: -2578553250743301179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_57
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1438
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b723c465621b0d0800000000000000
+      internalID: -3408901290855335073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_58
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 1439
+        width: 40
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a874f5a91e0a610800000000000000
+      internalID: 1630551118247856745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_59
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1439
+        width: 37
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8fc5f0702e5200800000000000000
+      internalID: 170609505419104235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_60
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1311
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbc7114b6a844b00800000000000000
+      internalID: 811926026091744182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_61
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1313
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f17bd31a54e59c0800000000000000
+      internalID: -3936632465447772341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_62
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1313
+        width: 37
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4740d36c71e059b0800000000000000
+      internalID: -5093323254189242548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_63
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1312
+        width: 40
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11de11ed8dcce2030800000000000000
+      internalID: 3471937594559950097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_64
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1311
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b245cfb234d4520800000000000000
+      internalID: 2687878408806083397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_65
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1311
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12e4eb91f9c449f0800000000000000
+      internalID: -485040820309401062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_66
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1310
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c68de9cd499e2f50800000000000000
+      internalID: 6858587841911162561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_67
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1309
+        width: 30
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eca3f84ff66b470800000000000000
+      internalID: 8410032450326679176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_68
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1309
+        width: 32
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b39cd0b389e1720800000000000000
+      internalID: 2818857796182293399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_69
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1309
+        width: 37
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565e10f8fa3dc8bb0800000000000000
+      internalID: -4932334740905532059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_70
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1309
+        width: 38
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28001b6375ea09d70800000000000000
+      internalID: 9047923340990283906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_71
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1309
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad23067e64a158c0800000000000000
+      internalID: -4012244998677123669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_72
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1184
+        width: 30
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e668fd41cce30a0800000000000000
+      internalID: -6899853189063479803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_73
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1184
+        width: 29
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e407073aca41f3840800000000000000
+      internalID: 5205902425972568142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_74
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1183
+        width: 35
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f18bc0143d44d90800000000000000
+      internalID: -7114329234998812872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_75
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1183
+        width: 36
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4be46ead279cdf00800000000000000
+      internalID: 1142954627900435278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_76
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1181
+        width: 35
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6e3a59cd80d10c0800000000000000
+      internalID: -4603513500606404894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_77
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1183
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a252101ac94f74e00800000000000000
+      internalID: 1029059993430730026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_78
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1182
+        width: 29
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561a2c8b592594980800000000000000
+      internalID: -8554215214210178715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_79
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1181
+        width: 30
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5909313739fa936d0800000000000000
+      internalID: -3010181828094750571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_80
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1180
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fe73c3ecea921a0800000000000000
+      internalID: -6833738758761222367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_81
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1180
+        width: 34
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a210ed52c8e92f7a0800000000000000
+      internalID: -6344834600243691222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_82
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1180
+        width: 34
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbf52fd70c220010800000000000000
+      internalID: 1153532866880470012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_83
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1180
+        width: 32
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49635089ca5b5ac50800000000000000
+      internalID: 6675941775536109204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_84
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1057
+        width: 34
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b9de883171ae470800000000000000
+      internalID: 8424571425619024666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_85
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1055
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c55f65606bcdc50800000000000000
+      internalID: 6691423284710694032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_86
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1054
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94f687d716f49cd0800000000000000
+      internalID: -2552144506551602017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_87
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1053
+        width: 32
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23ad2009f83ffb80800000000000000
+      internalID: -8358899741275348178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_88
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1051
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4306ef7a7a5267640800000000000000
+      internalID: 5077287031915044916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_89
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1053
+        width: 33
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aa949a5a91f2860800000000000000
+      internalID: 7507247303150381726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_90
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1055
+        width: 34
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdbb30120bc20010800000000000000
+      internalID: 1153707664282992051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_91
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1053
+        width: 36
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3dac3abf422eee0800000000000000
+      internalID: -1233382684742724697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_92
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1052
+        width: 35
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafdd9a086a52b5e0800000000000000
+      internalID: -1895353090268340307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_93
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1052
+        width: 35
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c226c358d928f55e0800000000000000
+      internalID: -1918671303179738580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_94
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 1051
+        width: 36
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6290cedbfe145d0800000000000000
+      internalID: -3079917071156828498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_95
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 1052
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ff0cc020bf7bb40800000000000000
+      internalID: 5456105459805126479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_96
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 928
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdc1a17945e4a260800000000000000
+      internalID: 7108058215499288051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_97
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 926
+        width: 37
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d808080398c16c7e0800000000000000
+      internalID: -1745676430009663347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_98
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 925
+        width: 37
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c916a3876df5cb20800000000000000
+      internalID: 3154205735075060161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_99
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 925
+        width: 37
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb45cf239e61e2ce0800000000000000
+      internalID: -1428178840991279937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_100
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 922
+        width: 37
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6332c8ab6f7d4dd30800000000000000
+      internalID: 4455423386067936054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_101
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 924
+        width: 38
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c17a56cdd2f050800000000000000
+      internalID: 5832968311388883291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_102
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 928
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587b2ed0b3c626490800000000000000
+      internalID: -7754516607486740603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_103
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 925
+        width: 38
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3d15a907f3de810800000000000000
+      internalID: 1796161579248636834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_104
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 924
+        width: 36
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abefa5d6ab268220800000000000000
+      internalID: 2487723839718419365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_105
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 924
+        width: 36
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23deb459c48ab3c90800000000000000
+      internalID: -7188967333291102926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_106
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 924
+        width: 36
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2950a67385a16d20800000000000000
+      internalID: 3270076788497209645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_107
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 925
+        width: 36
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e3afa2bed23c7f0800000000000000
+      internalID: -593580237821166011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_108
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 800
+        width: 36
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42e35730c9380e30800000000000000
+      internalID: 4469886127889965644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_109
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 798
+        width: 38
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b6c9edae8fa5760800000000000000
+      internalID: 7447538621451365141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_110
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 797
+        width: 38
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdb8ca96ac3328c0800000000000000
+      internalID: -4025306955680006706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_111
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 796
+        width: 39
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463b74225f81c8510800000000000000
+      internalID: 1552643412657156964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_112
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 794
+        width: 40
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e98a1d042b6de730800000000000000
+      internalID: 4029995044149299686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_113
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 796
+        width: 39
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe8e22bb808924b0800000000000000
+      internalID: -5464695335359181072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_114
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 800
+        width: 37
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4eeb1aed18c4a40800000000000000
+      internalID: 5353796850233042118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_115
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 799
+        width: 36
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e617ff02e3777340800000000000000
+      internalID: 4861481737537394401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_116
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 798
+        width: 36
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0f1c126f3c89a20800000000000000
+      internalID: 3069418607948722390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_117
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 797
+        width: 37
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797d8be8d5d07e3c0800000000000000
+      internalID: -4330477821215844457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_118
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 797
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529da1d7c3a6648d0800000000000000
+      internalID: -2862483705117877979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_119
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 798
+        width: 37
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585b2f5a01eae9a00800000000000000
+      internalID: 765240373226419589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_120
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 671
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b494def968c38b6c0800000000000000
+      internalID: -4127482509578647221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_121
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 670
+        width: 33
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f22a1ae38485a590800000000000000
+      internalID: -7663573488797867279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_122
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 669
+        width: 35
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465909c91e5e46fd0800000000000000
+      internalID: -2349500348423432860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_123
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 669
+        width: 36
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a980f4c4b25874e0800000000000000
+      internalID: -1983744699505014366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_124
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 667
+        width: 36
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83821e2257fd45da0800000000000000
+      internalID: -5956890712914974664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_125
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 668
+        width: 34
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182bfc1f5818f0f80800000000000000
+      internalID: -8138143589347642751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_126
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 671
+        width: 33
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157ba463803186310800000000000000
+      internalID: 1398388610290071377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_127
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 672
+        width: 34
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d8a1c6deb32b00800000000000000
+      internalID: 802694988183426631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_128
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 671
+        width: 35
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b9e7ddb97926d30800000000000000
+      internalID: 4423264479723035478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_129
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 671
+        width: 37
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4032ed4d2f09c4020800000000000000
+      internalID: 2327394480071516932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_130
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 671
+        width: 38
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb34798e1c1458e0800000000000000
+      internalID: -1705707441385882656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_131
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 672
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc2500676634cda0800000000000000
+      internalID: -5925551392092246853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_132
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 543
+        width: 31
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f7c35bd9b51a470800000000000000
+      internalID: 8404099112558690137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_133
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 543
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb00c3351405af9c0800000000000000
+      internalID: -3892710686408834884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_134
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 542
+        width: 33
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d2f54f1deb36b60800000000000000
+      internalID: 7738238393709964636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_135
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 542
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2dd848adfc40330800000000000000
+      internalID: 3676291733274874546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_136
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 541
+        width: 36
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9066f7f6532fb2a00800000000000000
+      internalID: 732945675695646217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_137
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 542
+        width: 34
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a05d2e9ace629f10800000000000000
+      internalID: 2275002578291740840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_138
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 543
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6bbd223b4704760800000000000000
+      internalID: 7440074897148851930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_139
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 545
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f17148a3bc5c940800000000000000
+      internalID: 5315878387365388129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_140
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 546
+        width: 37
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f0758ce8b6681b0800000000000000
+      internalID: -5654714021126402237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_141
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 545
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53b231aed0254000800000000000000
+      internalID: 19457913952318300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_142
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 545
+        width: 41
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9949365284d7d4c80800000000000000
+      internalID: -8336869586374519655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_143
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 544
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a731b8391106b4d0800000000000000
+      internalID: -3119304484070541408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_144
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 415
+        width: 31
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a51839dfdc998220800000000000000
+      internalID: 2488692754334881193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_145
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 415
+        width: 32
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7368e660270d5b0800000000000000
+      internalID: -5345647385739118673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_146
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 415
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc629ff920c0cae0800000000000000
+      internalID: -1531012586691990320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_147
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 415
+        width: 40
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74eebc06b613dd3e0800000000000000
+      internalID: -2027409919991615929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_148
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 415
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c499204e47515ec0800000000000000
+      internalID: -3579984235187301179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_149
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 416
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee520c02c53dc070800000000000000
+      internalID: 8128212010015022824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_150
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 415
+        width: 30
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5545d603d5b4d040800000000000000
+      internalID: 4671558631447414110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_151
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 416
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ac1fe9e423293a0800000000000000
+      internalID: -6660205585672058342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_152
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 416
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3c8906135ccd450800000000000000
+      internalID: 6114979209926984688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_153
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 416
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea313f27611bc5ac0800000000000000
+      internalID: -3865019670214798418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_154
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 415
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a46fbde0ba4acde0800000000000000
+      internalID: -1312154217661635420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_155
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 415
+        width: 37
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254a91a6aa84ac3f0800000000000000
+      internalID: -879810880435805102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_156
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 286
+        width: 28
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c17737cef41b7a60800000000000000
+      internalID: 7672749474652320200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_157
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 287
+        width: 31
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e4e99930a9465c0800000000000000
+      internalID: -4223081210313814480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_158
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 288
+        width: 36
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c01c62b2d02a430800000000000000
+      internalID: 3792608315184319531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_159
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 289
+        width: 41
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9aceca42ba78c830800000000000000
+      internalID: 4091655167643929246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_160
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 288
+        width: 39
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366f84c6a0b7a2000800000000000000
+      internalID: 11957233718457955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_161
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 289
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b4b3f4c44d286e0800000000000000
+      internalID: -1836672273801852101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_162
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 287
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6786b8b6f4a3a00800000000000000
+      internalID: 736988812347471605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_163
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 286
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01dce4762b557ae0800000000000000
+      internalID: -1552234275830705905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_164
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 286
+        width: 32
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4557badf50a1510800000000000000
+      internalID: 1520534411252421807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_165
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 286
+        width: 37
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d53407c24982f760800000000000000
+      internalID: 7490200050170344915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_166
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 284
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05d58db054fe2dd0800000000000000
+      internalID: -2508799314784561910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_167
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 285
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395e5a4ad85a2cf40800000000000000
+      internalID: 5747338102249481619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_168
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 158
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d426a8cc3f011b0800000000000000
+      internalID: -5687778269548360291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_169
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 159
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d037bf16450720800000000000000
+      internalID: 2811730644394103402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_170
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 160
+        width: 35
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89b95e7d2ae86cf0800000000000000
+      internalID: -258699497459566193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_171
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 159
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e5ad8fdc2f1b0d0800000000000000
+      internalID: -3408676476485476777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_172
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 157
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6de7ad0f2ea83180800000000000000
+      internalID: -9135360327005246098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_173
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 159
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111d46f144721e920800000000000000
+      internalID: 3017736398852903185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_174
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 160
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5270853809b96350800000000000000
+      internalID: 6010538622611124826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_175
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 157
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c100e2d4d78d14d0800000000000000
+      internalID: -3162222015203507772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_176
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 157
+        width: 33
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51be494083757f090800000000000000
+      internalID: -8000830314893743339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_177
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 156
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20ba21291ca03570800000000000000
+      internalID: 8444438525250285615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_178
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 154
+        width: 34
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f85de18828a6c750800000000000000
+      internalID: 6324927618620414197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 156
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc7a0126791caa40800000000000000
+      internalID: 5380703649952070833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_180
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 29
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6fe9b08a187a890800000000000000
+      internalID: -7446840900084369667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_181
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 31
+        width: 33
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b510f5bbb1a3e8a40800000000000000
+      internalID: 5372295296281674075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_182
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 30
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69a543a9bdfd3870800000000000000
+      internalID: 8664360231880730988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_183
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 29
+        width: 32
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2257c36f84b1a90800000000000000
+      internalID: -7342194545083997467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_184
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 26
+        width: 31
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56defb8d4e614fc60800000000000000
+      internalID: 7850925222558428517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_185
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 29
+        width: 33
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc07c03c178bf82a0800000000000000
+      internalID: -6732960119152414516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_186
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 31
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfda350a9222c1b0800000000000000
+      internalID: -5637905738606387263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_187
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 29
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea88b88b00489490800000000000000
+      internalID: -7739365541353583889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_188
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 28
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1d58b28f5bf2b70800000000000000
+      internalID: 8876513468057244065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_189
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 27
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80835f30cbd8324b0800000000000000
+      internalID: -5466369684037879800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_190
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 25
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d118f16737fde9460800000000000000
+      internalID: 7250478137109086493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_pole_191
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 27
+        width: 35
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025da9202483017a0800000000000000
+      internalID: -6408560413585517280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf1c6eb6b7fe117419a21009b7916ca7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walk_pole_0: -7247775491482993170
+      walk_pole_1: -9134489540727678329
+      walk_pole_10: 7696988420564647211
+      walk_pole_100: 4455423386067936054
+      walk_pole_101: 5832968311388883291
+      walk_pole_102: -7754516607486740603
+      walk_pole_103: 1796161579248636834
+      walk_pole_104: 2487723839718419365
+      walk_pole_105: -7188967333291102926
+      walk_pole_106: 3270076788497209645
+      walk_pole_107: -593580237821166011
+      walk_pole_108: 4469886127889965644
+      walk_pole_109: 7447538621451365141
+      walk_pole_11: 8312794007425555835
+      walk_pole_110: -4025306955680006706
+      walk_pole_111: 1552643412657156964
+      walk_pole_112: 4029995044149299686
+      walk_pole_113: -5464695335359181072
+      walk_pole_114: 5353796850233042118
+      walk_pole_115: 4861481737537394401
+      walk_pole_116: 3069418607948722390
+      walk_pole_117: -4330477821215844457
+      walk_pole_118: -2862483705117877979
+      walk_pole_119: 765240373226419589
+      walk_pole_12: 3117952219490502759
+      walk_pole_120: -4127482509578647221
+      walk_pole_121: -7663573488797867279
+      walk_pole_122: -2349500348423432860
+      walk_pole_123: -1983744699505014366
+      walk_pole_124: -5956890712914974664
+      walk_pole_125: -8138143589347642751
+      walk_pole_126: 1398388610290071377
+      walk_pole_127: 802694988183426631
+      walk_pole_128: 4423264479723035478
+      walk_pole_129: 2327394480071516932
+      walk_pole_13: -487034713643786803
+      walk_pole_130: -1705707441385882656
+      walk_pole_131: -5925551392092246853
+      walk_pole_132: 8404099112558690137
+      walk_pole_133: -3892710686408834884
+      walk_pole_134: 7738238393709964636
+      walk_pole_135: 3676291733274874546
+      walk_pole_136: 732945675695646217
+      walk_pole_137: 2275002578291740840
+      walk_pole_138: 7440074897148851930
+      walk_pole_139: 5315878387365388129
+      walk_pole_14: -8571625462004843695
+      walk_pole_140: -5654714021126402237
+      walk_pole_141: 19457913952318300
+      walk_pole_142: -8336869586374519655
+      walk_pole_143: -3119304484070541408
+      walk_pole_144: 2488692754334881193
+      walk_pole_145: -5345647385739118673
+      walk_pole_146: -1531012586691990320
+      walk_pole_147: -2027409919991615929
+      walk_pole_148: -3579984235187301179
+      walk_pole_149: 8128212010015022824
+      walk_pole_15: 828797525748382549
+      walk_pole_150: 4671558631447414110
+      walk_pole_151: -6660205585672058342
+      walk_pole_152: 6114979209926984688
+      walk_pole_153: -3865019670214798418
+      walk_pole_154: -1312154217661635420
+      walk_pole_155: -879810880435805102
+      walk_pole_156: 7672749474652320200
+      walk_pole_157: -4223081210313814480
+      walk_pole_158: 3792608315184319531
+      walk_pole_159: 4091655167643929246
+      walk_pole_16: -8172928229810057099
+      walk_pole_160: 11957233718457955
+      walk_pole_161: -1836672273801852101
+      walk_pole_162: 736988812347471605
+      walk_pole_163: -1552234275830705905
+      walk_pole_164: 1520534411252421807
+      walk_pole_165: 7490200050170344915
+      walk_pole_166: -2508799314784561910
+      walk_pole_167: 5747338102249481619
+      walk_pole_168: -5687778269548360291
+      walk_pole_169: 2811730644394103402
+      walk_pole_17: 5202277577141367468
+      walk_pole_170: -258699497459566193
+      walk_pole_171: -3408676476485476777
+      walk_pole_172: -9135360327005246098
+      walk_pole_173: 3017736398852903185
+      walk_pole_174: 6010538622611124826
+      walk_pole_175: -3162222015203507772
+      walk_pole_176: -8000830314893743339
+      walk_pole_177: 8444438525250285615
+      walk_pole_178: 6324927618620414197
+      walk_pole_179: 5380703649952070833
+      walk_pole_18: 4741968704298806041
+      walk_pole_180: -7446840900084369667
+      walk_pole_181: 5372295296281674075
+      walk_pole_182: 8664360231880730988
+      walk_pole_183: -7342194545083997467
+      walk_pole_184: 7850925222558428517
+      walk_pole_185: -6732960119152414516
+      walk_pole_186: -5637905738606387263
+      walk_pole_187: -7739365541353583889
+      walk_pole_188: 8876513468057244065
+      walk_pole_189: -5466369684037879800
+      walk_pole_19: -1467118958192804483
+      walk_pole_190: 7250478137109086493
+      walk_pole_191: -6408560413585517280
+      walk_pole_2: -8910260884404045305
+      walk_pole_20: 5533548425173590400
+      walk_pole_21: 2743765971334825677
+      walk_pole_22: -4277544572396062388
+      walk_pole_23: -7154736214107703101
+      walk_pole_24: 8081343739841196538
+      walk_pole_25: 2163784499592119764
+      walk_pole_26: -1197071700109861822
+      walk_pole_27: -6312751802523199952
+      walk_pole_28: -2826699206686897128
+      walk_pole_29: 7433091565484530180
+      walk_pole_3: -1506651331998597670
+      walk_pole_30: 4928704625745950355
+      walk_pole_31: 1981715112763763055
+      walk_pole_32: -6195688129829358179
+      walk_pole_33: -4593977376826338828
+      walk_pole_34: -8008481012058749977
+      walk_pole_35: 3837223049100813531
+      walk_pole_36: -1974909410583858564
+      walk_pole_37: -1420529987059677070
+      walk_pole_38: 3015499581414443826
+      walk_pole_39: -1720564427455674060
+      walk_pole_4: -1098938673864138808
+      walk_pole_40: -6128461435096430412
+      walk_pole_41: 5784743671125544047
+      walk_pole_42: 3652625810859375533
+      walk_pole_43: -7343505850224312975
+      walk_pole_44: -7539235849816413275
+      walk_pole_45: 6291201572052925235
+      walk_pole_46: -8363778387684876219
+      walk_pole_47: -1897455085053372235
+      walk_pole_48: 271227990493060257
+      walk_pole_49: 5266838396386547789
+      walk_pole_5: 4197988194180447226
+      walk_pole_50: -5022806513372291950
+      walk_pole_51: -6729003552920091282
+      walk_pole_52: 1676703527449032781
+      walk_pole_53: 8930394684445230702
+      walk_pole_54: -9186293253182518103
+      walk_pole_55: -7051209818398891943
+      walk_pole_56: -2578553250743301179
+      walk_pole_57: -3408901290855335073
+      walk_pole_58: 1630551118247856745
+      walk_pole_59: 170609505419104235
+      walk_pole_6: -7198201544374228005
+      walk_pole_60: 811926026091744182
+      walk_pole_61: -3936632465447772341
+      walk_pole_62: -5093323254189242548
+      walk_pole_63: 3471937594559950097
+      walk_pole_64: 2687878408806083397
+      walk_pole_65: -485040820309401062
+      walk_pole_66: 6858587841911162561
+      walk_pole_67: 8410032450326679176
+      walk_pole_68: 2818857796182293399
+      walk_pole_69: -4932334740905532059
+      walk_pole_7: 6570010025656324874
+      walk_pole_70: 9047923340990283906
+      walk_pole_71: -4012244998677123669
+      walk_pole_72: -6899853189063479803
+      walk_pole_73: 5205902425972568142
+      walk_pole_74: -7114329234998812872
+      walk_pole_75: 1142954627900435278
+      walk_pole_76: -4603513500606404894
+      walk_pole_77: 1029059993430730026
+      walk_pole_78: -8554215214210178715
+      walk_pole_79: -3010181828094750571
+      walk_pole_8: 2427954662374449444
+      walk_pole_80: -6833738758761222367
+      walk_pole_81: -6344834600243691222
+      walk_pole_82: 1153532866880470012
+      walk_pole_83: 6675941775536109204
+      walk_pole_84: 8424571425619024666
+      walk_pole_85: 6691423284710694032
+      walk_pole_86: -2552144506551602017
+      walk_pole_87: -8358899741275348178
+      walk_pole_88: 5077287031915044916
+      walk_pole_89: 7507247303150381726
+      walk_pole_9: -4901398962238439308
+      walk_pole_90: 1153707664282992051
+      walk_pole_91: -1233382684742724697
+      walk_pole_92: -1895353090268340307
+      walk_pole_93: -1918671303179738580
+      walk_pole_94: -3079917071156828498
+      walk_pole_95: 5456105459805126479
+      walk_pole_96: 7108058215499288051
+      walk_pole_97: -1745676430009663347
+      walk_pole_98: 3154205735075060161
+      walk_pole_99: -1428178840991279937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

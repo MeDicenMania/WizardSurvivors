@@ -8,7 +8,7 @@ public class IceAura : MeleSpells
    protected override void Start()
     {
         base.Start();
-
+       transform.localScale = Vector3.one * SpellData.Speed;
         markedEnemies = new List <GameObject>();
     }
     protected override void OnTriggerEnter2D(Collider2D col)               //nerfeo esta cagada
@@ -16,7 +16,7 @@ public class IceAura : MeleSpells
         if(col.CompareTag("Enemy") && !markedEnemies.Contains(col.gameObject))
         { 
             EnemyStats enemy = col.GetComponent<EnemyStats>();
-            enemy.TakeDamage(getCurrentDamage());
+            enemy.TakeDamage(getCurrentDamage(),Element.Ice);
             markedEnemies.Add(col.gameObject);
         }
         else if (col.CompareTag("Prop"))

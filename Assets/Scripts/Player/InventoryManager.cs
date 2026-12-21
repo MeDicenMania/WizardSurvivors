@@ -16,6 +16,14 @@ public class InventoryManager : MonoBehaviour
     public int[] spellLevels = new int [6];
     public int[] passiveItemsLevels = new int [6];
 
+    const int PassiveStart = 0;
+    const int PassiveCount = 2;
+    const int ActiveStart = 2;
+    const int ActiveCount = 2;
+
+    static readonly KeyCode[] ActiveKeys = { KeyCode.Q, KeyCode.E };                  //TERMINAR DE DEFINIR EL COMPORTAMIENTO DE CADA LISTA Y COMO SE DEFINE CADA INDICE/LISTA TIENE QUe estar limitado
+
+
     [System.Serializable]
     public class SpellUpgrade
     {
@@ -67,32 +75,32 @@ public class InventoryManager : MonoBehaviour
         EnsureSlots(passiveitemconsUI, 6);
     }
 
+    public int GetFreeSlot(SpellType type)
+    {
+        int start = type == SpellType.Passive ? PassiveStart : ActiveStart;
+        int count = type == SpellType.Passive ? PassiveCount : ActiveCount;
+
+        for (int i = start; i < start + count; i++)
+        {
+            if (spellSlots[i] == null) return i;
+        }
+        return -1; // grupo lleno
+    }
+    public bool HasFreeSlot(SpellType type)
+    {
+        return GetFreeSlot(type) != -1;
+    }
+    bool IsOwned(SpellsScriptableObjects data)
+    {
+        foreach (SpellSystem s in spellSlots)
+        {
+            if (s != null && s.spellData == data) return true;
+        }
+        return false;
+    }
+
     private static void EnsureSlots<T>(List<T> slots, int count) where T : class
     { while (slots.Count < count) slots.Add(null); }
-
-    /// <summary>Validates the skill tree and cheapest graph route, then buys the spell for XP.</summary>
-    //public bool TryPurchaseSpell(SpellsScriptableObjects target)
-    //{
-    //    if (target == null || spellSkillTree == null || spellPurchaseGraph == null || stats == null) return false;
-    //    HashSet<SpellsScriptableObjects> owned = new HashSet<SpellsScriptableObjects>();
-    //    foreach (SpellSystem spell in spellSlots)
-    //        if (spell != null && spell.spellData != null) owned.Add(spell.spellData);
-    //    if (owned.Contains(target) || !spellSkillTree.Contains(target)) return false;
-    //    if (!spellSkillTree.GetUnlockableSpells(owned).Contains(target)) return false;
-
-    //    SpellPurchaseGraph.PurchasePath cheapest = null;
-    //    foreach (SpellsScriptableObjects source in owned)
-    //        if (spellPurchaseGraph.TryGetCheapestPath(source, target, out SpellPurchaseGraph.PurchasePath candidate) &&
-    //            (cheapest == null || candidate.totalCost < cheapest.totalCost)) cheapest = candidate;
-    //    if (cheapest == null || stats.experience < cheapest.totalCost || stats.SpellIndex >= spellSlots.Count) return false;
-
-    //    GameObject prefab = FindSpellPrefab(target);
-    //    if (prefab == null) return false;
-    //    stats.experience -= cheapest.totalCost;
-    //    stats.SpawnSpell(prefab);
-    //    return true;
-    //}
-
     public bool CanReceivePurchasedItem(GameObject itemPrefab)
     {
         if (itemPrefab == null)
@@ -227,6 +235,7 @@ public class InventoryManager : MonoBehaviour
     }
     public void AddSpell(int slot, SpellSystem newSpell)     //añade un nuevo hechizo a tu inventario/arsenal qsy
     {
+        Debug.Log($"AddSpell: {newSpell.name}, tipo {newSpell.spellData.SpellType}, slot {slot}");
         EnsureSlots(spellSlots, 4);
         EnsureSlots(spellIconsUI, 4);
         if (slot < 0 || slot >= spellSlots.Count) return;
@@ -234,11 +243,15 @@ public class InventoryManager : MonoBehaviour
         spellLevels[slot] = newSpell.spellData.Level;
         spellIconsUI[slot].enabled = true;
         spellIconsUI[slot].sprite = newSpell.spellData.Icon;
-
+        if (newSpell.spellData.SpellType == SpellType.Active && newSpell is ActiveSpellController active)
+        {
+            active.SetCastKey(ActiveKeys[slot - ActiveStart]);
+        }
         if (GameManager.instance != null && GameManager.instance.ischoosingUpgrades)
         {
             GameManager.instance.EndLevelUp();
         }
+
     }
     
     public void AddPassiveItem(int slot,PassiveItem newItem)
@@ -319,6 +332,13 @@ public class InventoryManager : MonoBehaviour
         List<SpellUpgrade> avaliableSpellUpgrades = new List<SpellUpgrade>(spellUpgradeOptions);
         List <PasiveItemUpgrade> avaliablePassiveItemsUpgrades = new List<PasiveItemUpgrade>(passiveItemsUpgradeOptions);
 
+        avaliableSpellUpgrades.RemoveAll(option =>option != null &&option.spellsData != null &&!IsOwned(option.spellsData) &&!HasFreeSlot(option.spellsData.SpellType));
+
+        Debug.Log($"Hechizos disponibles en el menú: {avaliableSpellUpgrades.Count}");
+        foreach (var o in avaliableSpellUpgrades)
+        {
+            Debug.Log($"- {o.spellsData.Name} | index {o.spellUpgradeIndex} | next: {o.spellsData.NextLevelPrefab}");
+        }
 
         foreach (var upgradeOption in upgradeOptions)
         {
@@ -370,8 +390,8 @@ public class InventoryManager : MonoBehaviour
 
 
                                 //ponemos descripcion y nombre
-                                upgradeOption.upgradeDescriptionUI.text = choosenSpellUpgrade.spellsData.NextLevelPrefab.GetComponent<SpellController>().spellData.Description;
-                                upgradeOption.upgradeTextUI.text = choosenSpellUpgrade.spellsData.NextLevelPrefab.GetComponent<SpellController>().spellData.Name;
+                                upgradeOption.upgradeDescriptionUI.text = choosenSpellUpgrade.spellsData.NextLevelPrefab.GetComponent<SpellSystem>().spellData.Description;
+                                upgradeOption.upgradeTextUI.text = choosenSpellUpgrade.spellsData.NextLevelPrefab.GetComponent<SpellSystem>().spellData.Name;
                             }
                             break;
 

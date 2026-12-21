@@ -178,7 +178,7 @@ public class PlayerStats : MonoBehaviour
 
         SpawnSpell(wizardData.StartingSpell);
         SpawnItem(item1);
-        // SpawnItem(item2);
+        SpawnItem(item2);
 
     
 
@@ -331,7 +331,12 @@ public class PlayerStats : MonoBehaviour
 
     public void SpawnSpell(GameObject spell)
     {
-        if (inventory != null && SpellIndex >= inventory.spellSlots.Count)
+        SpellSystem prefabSpell = spell.GetComponent<SpellSystem>();
+        if (prefabSpell == null) return;
+
+        int slot = inventory != null ? inventory.GetFreeSlot(prefabSpell.spellData.SpellType) : -1;
+
+        if (slot == -1)
         {
             Debug.LogError("spelllimitreached");
             return;
@@ -341,12 +346,7 @@ public class PlayerStats : MonoBehaviour
         spawnSpell.transform.SetParent(transform);
         spawnedSpeells.Add(spawnSpell);
 
-        if (inventory != null)
-        {
-            inventory.AddSpell(SpellIndex, spawnSpell.GetComponent<SpellSystem>());
-        }
-
-        SpellIndex++;
+        inventory.AddSpell(slot, spawnSpell.GetComponent<SpellSystem>());
     }
 
     public void SpawnItem(GameObject passiveItem)

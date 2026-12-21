@@ -46,3 +46,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IceController
   spellData: {fileID: 11400000, guid: 0d67a580ceaaa3e4ebb6e1d7e9675aa0, type: 2}
   currentCooldown: 0
+  chart: {fileID: 11400000, guid: 01576ee51d82b454a889de7dca7830c1, type: 2}
+  shootClosestFirst: 1
